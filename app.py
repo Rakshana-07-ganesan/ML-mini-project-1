@@ -230,16 +230,10 @@ def eda_and_model(artifact: dict) -> None:
                  width="stretch", hide_index=True)
     st.subheader("80% interval coverage")
     st.caption("Intervals use per-item validation residual quantiles; coverage is measured on the synthetic test period.")
-    residuals = artifact["validation_residuals"]
-    from src.policies import interval_and_quantity
-    coverage_hits = []
-    for row in predictions.to_dict("records"):
-        item = next(item for item in artifact["config"]["items"] if item["id"] == row["item_id"])
-        interval = interval_and_quantity(
-            float(row["forecast_selected"]), residuals.get(row["item_id"], []), item
-        )
-        coverage_hits.append(interval["interval_low"] <= row["true_demand"] <= interval["interval_high"])
-    st.metric("Actual test coverage", f"{sum(coverage_hits) / max(1, len(coverage_hits)):.1%}")
+    coverage = pd.read_csv(ROOT / "outputs" / "interval_coverage.csv")
+    overall_coverage = coverage.loc[coverage["scope"].eq("overall"), "actual_coverage"].iloc[0]
+    st.metric("Actual test coverage", f"{overall_coverage:.1%}")
+    st.dataframe(coverage, width="stretch", hide_index=True)
     st.subheader("Largest synthetic forecast error")
     surprise = pd.read_json(ROOT / "outputs" / "surprising_day.json", typ="series")
     st.json(surprise.to_dict())

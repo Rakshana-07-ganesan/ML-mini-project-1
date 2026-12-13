@@ -14,6 +14,7 @@ from sklearn.metrics import mean_absolute_error, mean_squared_error
 from src.censoring import add_training_target, estimate_censored_demand
 from src.config import ROOT, load_config
 from src.features import FEATURE_COLUMNS, build_features
+from src.policies import interval_and_quantity
 from src.validate import apply_closure_corrections
 
 
@@ -130,7 +131,6 @@ def fit_project(config: dict | None = None) -> dict[str, Any]:
     test_predictions = {name: estimator.predict(x_test) for name, estimator in estimators.items()}
     test_predictions["baseline"] = test_baseline
     selected_prediction = test_predictions[selected]
-    residual_source = validation["true_demand"].to_numpy() - val_predictions[selected]
     validation_residuals = {
         item_id: (
             validation.loc[validation["item_id"].eq(item_id), "true_demand"].to_numpy()
@@ -138,6 +138,15 @@ def fit_project(config: dict | None = None) -> dict[str, Any]:
         ).astype(float).tolist()
         for item_id in item_ids
     }
+    item_by_id = {item["id"]: item for item in items}
+    test_intervals = [
+        interval_and_quantity(
+            float(prediction),
+            validation_residuals.get(str(item_id), []),
+            item_by_id[str(item_id)],
+        )
+        for prediction, item_id in zip(selected_prediction, test["item_id"])
+    ]
     all_metrics = []
     for name, prediction in val_predictions.items():
         all_metrics.extend(metric_rows(validation["true_demand"], pd.Series(prediction),
@@ -145,16 +154,31 @@ def fit_project(config: dict | None = None) -> dict[str, Any]:
     for name, prediction in test_predictions.items():
         all_metrics.extend(metric_rows(test["true_demand"], pd.Series(prediction),
                                        test, "test", name))
-
     test_out = test[["service_date", "meal_slot", "item_id", "day_type", "event_flag",
                      "exam_flag", "weather", "units_prepared", "units_sold",
                      "leftover_units", "censored", "true_demand"]].copy()
     for name, prediction in test_predictions.items():
         test_out[f"forecast_{name}"] = prediction
     test_out["forecast_selected"] = selected_prediction
+    test_out["interval_low"] = [interval["interval_low"] for interval in test_intervals]
+    test_out["interval_high"] = [interval["interval_high"] for interval in test_intervals]
     test_out["absolute_error_selected"] = (
         test_out["true_demand"] - test_out["forecast_selected"]
     ).abs()
+    test_out["interval_covered"] = (
+        test_out["true_demand"].ge(test_out["interval_low"])
+        & test_out["true_demand"].le(test_out["interval_high"])
+    )
+    coverage_rows = [{
+        "scope": "overall", "scope_value": "all", "n": int(len(test_out)),
+        "nominal_coverage": 0.8,
+        "actual_coverage": float(test_out["interval_covered"].mean()),
+    }]
+    coverage_rows.extend({
+        "scope": "item", "scope_value": item_id, "n": int(len(group)),
+        "nominal_coverage": 0.8,
+        "actual_coverage": float(group["interval_covered"].mean()),
+    } for item_id, group in test_out.groupby("item_id"))
     training_references = corrected_train
     test_out["demand_estimate_uncorrected"] = test_out["units_sold"]
     test_out["demand_estimate_corrected"] = test_out.apply(
@@ -179,6 +203,7 @@ def fit_project(config: dict | None = None) -> dict[str, Any]:
     outputs = ROOT / "outputs"
     outputs.mkdir(exist_ok=True)
     pd.DataFrame(all_metrics).to_csv(outputs / "results_table.csv", index=False)
+    pd.DataFrame(coverage_rows).to_csv(outputs / "interval_coverage.csv", index=False)
     test_out.to_csv(outputs / "holdout_predictions.csv", index=False)
     pd.DataFrame(censor_rows).to_csv(outputs / "censoring_comparison.csv", index=False)
     pd.DataFrame([{

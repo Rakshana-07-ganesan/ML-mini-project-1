@@ -1,0 +1,8 @@
+scope,scope_value,n,nominal_coverage,actual_coverage
+overall,all,82,0.8,0.7560975609756098
+item,idli,12,0.8,0.9166666666666666
+item,lemon_rice,14,0.8,0.6428571428571429
+item,masala_dosa,14,0.8,0.7142857142857143
+item,samosa,14,0.8,0.6428571428571429
+item,tea,14,0.8,0.7857142857142857
+item,veg_meals,14,0.8,0.8571428571428571
