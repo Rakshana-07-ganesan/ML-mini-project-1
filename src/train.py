@@ -14,6 +14,7 @@ from sklearn.metrics import mean_absolute_error, mean_squared_error
 from src.censoring import add_training_target, estimate_censored_demand
 from src.config import ROOT, load_config
 from src.features import FEATURE_COLUMNS, build_features
+from src.validate import apply_closure_corrections
 
 
 def baseline_forecasts(frame: pd.DataFrame, train: pd.DataFrame) -> pd.Series:
@@ -71,6 +72,10 @@ def fit_project(config: dict | None = None) -> dict[str, Any]:
     truth_path = ROOT / "data" / "holdout" / "synthetic_truth.csv"
     data = pd.read_csv(processed_path, parse_dates=["service_date"])
     truth = pd.read_csv(truth_path)
+    corrections_path = ROOT / "data" / "processed" / "closure_corrections.csv"
+    if corrections_path.exists():
+        corrections = pd.read_csv(corrections_path)
+        data = apply_closure_corrections(data, corrections)
     data = data.loc[~data["closure_flag"].astype(bool)].copy().reset_index(drop=True)
     data["date_key"] = data["service_date"].dt.strftime("%Y-%m-%d")
     data = data.merge(truth[["service_date", "item_id", "true_demand"]],

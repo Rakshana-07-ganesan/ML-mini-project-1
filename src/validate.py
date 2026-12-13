@@ -74,3 +74,29 @@ def clean_raw(frame: pd.DataFrame) -> tuple[pd.DataFrame, pd.DataFrame, dict[str
     }
     clean["service_date"] = pd.to_datetime(clean["service_date"]).dt.strftime("%Y-%m-%d")
     return clean, rejected, log
+
+
+def apply_closure_corrections(
+    frame: pd.DataFrame,
+    corrections: pd.DataFrame,
+) -> pd.DataFrame:
+    """Apply manager closure flags to a copy; never edit generated raw records."""
+    required = {"service_date", "item_id", "closure_flag"}
+    if not required.issubset(corrections.columns):
+        raise ValueError("Closure corrections need service_date, item_id, and closure_flag.")
+    result = frame.copy()
+    result["closure_flag"] = pd.to_numeric(result["closure_flag"], errors="coerce").fillna(0).astype(int)
+    correction_map = {}
+    for row in corrections.itertuples(index=False):
+        key = (pd.Timestamp(row.service_date).strftime("%Y-%m-%d"), str(row.item_id))
+        value = int(row.closure_flag)
+        if value not in (0, 1):
+            raise ValueError("closure_flag must be 0 or 1.")
+        correction_map[key] = value
+    dates = pd.to_datetime(result["service_date"]).dt.strftime("%Y-%m-%d")
+    keys = list(zip(dates, result["item_id"].astype(str)))
+    result["closure_flag"] = [
+        correction_map.get(key, current)
+        for key, current in zip(keys, result["closure_flag"].tolist())
+    ]
+    return result

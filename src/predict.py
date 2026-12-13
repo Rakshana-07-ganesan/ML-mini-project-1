@@ -30,13 +30,16 @@ def predict_next(
     model_artifact: dict[str, Any] | None = None,
     shortage_penalty: float | None = None,
     unit_cost: float | None = None,
+    day_type_override: str | None = None,
 ) -> pd.DataFrame:
     artifact = model_artifact or load_model()
     config = artifact["config"]
     item_ids = artifact["item_ids"]
     output = []
     date = pd.Timestamp(service_date)
-    day_type = "weekend" if date.day_of_week >= 5 else ("friday" if date.day_of_week == 4 else "weekday")
+    day_type = day_type_override or (
+        "weekend" if date.day_of_week >= 5 else ("friday" if date.day_of_week == 4 else "weekday")
+    )
     for item in config["items"]:
         item_id = item["id"]
         if artifact["selected_model"] == "baseline":
@@ -49,7 +52,9 @@ def predict_next(
             ].sort_values("service_date").tail(4)
             prediction = float(prior["units_sold"].mean()) if not prior.empty else 0.0
         else:
-            row = future_features(history, item_ids, item_id, date, event, exam, weather)
+            row = future_features(
+                history, item_ids, item_id, date, event, exam, weather, day_type
+            )
             prediction = float(artifact["model"].predict(row[artifact["feature_columns"]])[0])
         item_cost = {**item}
         if unit_cost is not None:

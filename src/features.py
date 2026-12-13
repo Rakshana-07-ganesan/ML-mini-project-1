@@ -60,6 +60,7 @@ def future_features(
     event: int,
     exam: int,
     weather: str,
+    day_type: str | None = None,
 ) -> pd.DataFrame:
     """Build one prediction row from closed services strictly before the date."""
     date = pd.Timestamp(service_date)
@@ -75,6 +76,11 @@ def future_features(
     last_sales = sales.tail(4)
     lag7 = float(sales.iloc[-7]) if len(sales) >= 7 else float(sales.mean()) if len(sales) else 0.0
     values = _calendar(date, item_ids.index(item_id), event, exam, weather)
+    if day_type not in (None, "weekday", "friday", "weekend"):
+        raise ValueError("day_type must be weekday, friday, or weekend.")
+    if day_type is not None:
+        values["is_weekend"] = float(day_type == "weekend")
+        values["is_friday"] = float(day_type == "friday")
     values.update({
         "lag_1": float(sales.iloc[-1]) if len(sales) else 0.0,
         "lag_7": lag7,
