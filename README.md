@@ -37,7 +37,10 @@ Edit item assumptions and project settings in `config.yaml`, then run:
 
 ```powershell
 python -m src.generate_data
+python -m src.eda
 python -m src.train
+python -m src.simulate
+python -m src.reports
 ```
 
 Never put observed customer data into the synthetic training set. The optional
@@ -51,6 +54,13 @@ control, sign in at Streamlit Community Cloud, create an app from that
 repository, select branch `main`, set main file to `app.py`, and choose Python
 3.11 in advanced settings. GitHub publishing and account actions require the
 repository owner to sign in and complete them.
+
+The publishing steps are: (1) sign in to GitHub and create an empty repository;
+(2) configure that repository as this local repo's `origin` and push branch
+`main`; (3) sign in to Streamlit Community Cloud; (4) click **Create app**,
+choose the repository and `main` branch, enter `app.py` as the main file, set
+Python 3.11 in advanced settings, and click **Deploy**. Do not upload secrets;
+this app does not require any.
 
 ## Outputs and limits
 

@@ -7,6 +7,7 @@ project:
 items:
   - id: idli
     label: Idli
+    assumption_label: ASSUMPTION (INR)
     unit_cost: 12
     selling_price: 30
     shortage_penalty: 8
@@ -16,6 +17,7 @@ items:
     popularity: 1.15
   - id: masala_dosa
     label: Masala dosa
+    assumption_label: ASSUMPTION (INR)
     unit_cost: 28
     selling_price: 65
     shortage_penalty: 15
@@ -25,6 +27,7 @@ items:
     popularity: 1.0
   - id: veg_meals
     label: Veg meals
+    assumption_label: ASSUMPTION (INR)
     unit_cost: 42
     selling_price: 90
     shortage_penalty: 18
@@ -34,6 +37,7 @@ items:
     popularity: 1.25
   - id: lemon_rice
     label: Lemon rice
+    assumption_label: ASSUMPTION (INR)
     unit_cost: 20
     selling_price: 48
     shortage_penalty: 10
@@ -43,6 +47,7 @@ items:
     popularity: 0.9
   - id: samosa
     label: Samosa
+    assumption_label: ASSUMPTION (INR)
     unit_cost: 10
     selling_price: 25
     shortage_penalty: 7
@@ -52,6 +57,7 @@ items:
     popularity: 1.1
   - id: tea
     label: Tea
+    assumption_label: ASSUMPTION (INR)
     unit_cost: 5
     selling_price: 12
     shortage_penalty: 3
