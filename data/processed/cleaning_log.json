@@ -1,0 +1,8 @@
+{
+  "input_rows": 672,
+  "accepted_rows": 667,
+  "rejected_rows": 5,
+  "missing_values_in_accepted_rows": 6,
+  "reconciliation_failures": 5,
+  "missing_disposal_reasons": 0
+}

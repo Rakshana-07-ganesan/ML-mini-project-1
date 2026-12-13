@@ -1,0 +1,673 @@
+service_date,meal_slot,item_id,units_prepared,units_sold,leftover_units,other_disposal,disposal_reason,price_band,event_flag,day_type,closure_flag,source,weather,exam_flag
+2025-01-06,lunch,idli,32,32,0,0,,standard,0,weekday,0,SYNTHETIC,clear,0
+2025-01-06,lunch,masala_dosa,26,26,0,0,,standard,0,weekday,0,SYNTHETIC,clear,0
+2025-01-06,lunch,veg_meals,41,41,0,0,,standard,0,weekday,0,SYNTHETIC,clear,0
+2025-01-06,lunch,lemon_rice,29,17,10,2,quality hold,standard,0,weekday,0,SYNTHETIC,clear,0
+2025-01-06,lunch,samosa,33,33,0,0,,standard,0,weekday,0,SYNTHETIC,clear,0
+2025-01-06,lunch,tea,41,37,4,0,,standard,0,weekday,0,SYNTHETIC,clear,0
+2025-01-07,lunch,idli,39,39,0,0,,standard,0,weekday,0,SYNTHETIC,clear,0
+2025-01-07,lunch,masala_dosa,31,29,1,1,quality hold,standard,0,weekday,0,SYNTHETIC,clear,0
+2025-01-07,lunch,veg_meals,42,42,0,0,,standard,0,weekday,0,SYNTHETIC,clear,0
+2025-01-07,lunch,lemon_rice,25,25,0,0,,standard,0,weekday,0,SYNTHETIC,clear,0
+2025-01-07,lunch,samosa,36,33,2,1,quality hold,standard,0,weekday,0,SYNTHETIC,clear,0
+2025-01-07,lunch,tea,46,35,10,1,quality hold,standard,0,weekday,0,SYNTHETIC,clear,0
+2025-01-08,lunch,idli,31,31,0,0,,standard,0,weekday,0,SYNTHETIC,clear,0
+2025-01-08,lunch,masala_dosa,37,37,0,0,,standard,0,weekday,0,SYNTHETIC,clear,0
+2025-01-08,lunch,veg_meals,34,34,0,0,,standard,0,weekday,0,SYNTHETIC,clear,0
+2025-01-08,lunch,lemon_rice,24,24,0,0,,standard,0,weekday,0,SYNTHETIC,clear,0
+2025-01-08,lunch,samosa,40,37,3,0,,standard,0,weekday,0,SYNTHETIC,clear,0
+2025-01-08,lunch,tea,40,40,0,0,,standard,0,weekday,0,SYNTHETIC,clear,0
+2025-01-09,lunch,idli,30,30,0,0,,standard,0,weekday,0,SYNTHETIC,clear,0
+2025-01-09,lunch,masala_dosa,29,29,0,0,,standard,0,weekday,0,SYNTHETIC,clear,0
+2025-01-09,lunch,veg_meals,42,38,4,0,,standard,0,weekday,0,SYNTHETIC,clear,0
+2025-01-09,lunch,lemon_rice,25,25,0,0,,standard,0,weekday,0,SYNTHETIC,clear,0
+2025-01-09,lunch,samosa,32,32,0,0,,standard,0,weekday,0,SYNTHETIC,clear,0
+2025-01-09,lunch,tea,50,49,1,0,,standard,0,weekday,0,SYNTHETIC,clear,0
+2025-01-10,lunch,idli,38,38,0,0,,standard,0,friday,0,SYNTHETIC,clear,0
+2025-01-10,lunch,masala_dosa,31,29,2,0,,standard,0,friday,0,SYNTHETIC,clear,0
+2025-01-10,lunch,veg_meals,48,48,0,0,,standard,0,friday,0,SYNTHETIC,clear,0
+2025-01-10,lunch,lemon_rice,34,26,8,0,,standard,0,friday,0,SYNTHETIC,clear,0
+2025-01-10,lunch,samosa,34,34,0,0,,standard,0,friday,0,SYNTHETIC,clear,0
+2025-01-10,lunch,tea,50,50,0,0,,standard,0,friday,0,SYNTHETIC,clear,0
+2025-01-11,lunch,idli,43,26,16,1,quality hold,standard,0,weekend,0,SYNTHETIC,rain,0
+2025-01-11,lunch,masala_dosa,29,28,1,0,,standard,0,weekend,0,SYNTHETIC,rain,0
+2025-01-11,lunch,veg_meals,31,31,0,0,,standard,0,weekend,0,SYNTHETIC,rain,0
+2025-01-11,lunch,lemon_rice,24,21,3,0,,standard,0,weekend,0,SYNTHETIC,rain,0
+2025-01-11,lunch,samosa,30,30,0,0,,standard,0,weekend,0,SYNTHETIC,rain,0
+2025-01-11,lunch,tea,49,14,30,5,quality hold,standard,0,weekend,0,SYNTHETIC,rain,0
+2025-01-12,lunch,idli,30,27,2,1,quality hold,standard,0,weekend,0,SYNTHETIC,cloudy,0
+2025-01-12,lunch,masala_dosa,20,20,0,0,,standard,0,weekend,0,SYNTHETIC,cloudy,0
+2025-01-12,lunch,veg_meals,34,23,8,3,quality hold,standard,0,weekend,0,SYNTHETIC,cloudy,0
+2025-01-12,lunch,lemon_rice,20,20,0,0,,standard,0,weekend,0,SYNTHETIC,cloudy,0
+2025-01-12,lunch,samosa,22,22,0,0,,standard,0,weekend,0,SYNTHETIC,cloudy,0
+2025-01-12,lunch,tea,31,31,0,0,,standard,0,weekend,0,SYNTHETIC,cloudy,0
+2025-01-13,lunch,idli,38,38,0,0,,standard,0,weekday,0,SYNTHETIC,clear,0
+2025-01-13,lunch,masala_dosa,31,30,1,0,,standard,0,weekday,0,SYNTHETIC,clear,0
+2025-01-13,lunch,veg_meals,41,41,0,0,,standard,0,weekday,0,SYNTHETIC,clear,0
+2025-01-13,lunch,lemon_rice,27,27,0,0,,standard,0,weekday,0,SYNTHETIC,clear,0
+2025-01-13,lunch,samosa,41,29,11,1,quality hold,standard,0,weekday,0,SYNTHETIC,clear,0
+2025-01-13,lunch,tea,37,37,0,0,,standard,0,weekday,0,SYNTHETIC,clear,0
+2025-01-14,lunch,idli,40,32,7,1,quality hold,standard,0,weekday,0,SYNTHETIC,clear,0
+2025-01-14,lunch,masala_dosa,29,26,3,0,,standard,0,weekday,0,SYNTHETIC,clear,0
+2025-01-14,lunch,veg_meals,37,36,1,0,,standard,0,weekday,0,SYNTHETIC,clear,0
+2025-01-14,lunch,lemon_rice,32,28,2,2,quality hold,standard,0,weekday,0,SYNTHETIC,clear,0
+2025-01-14,lunch,samosa,29,28,1,0,,standard,0,weekday,0,SYNTHETIC,clear,0
+2025-01-14,lunch,tea,36,36,0,0,,standard,0,weekday,0,SYNTHETIC,clear,0
+2025-01-15,lunch,idli,33,33,0,0,,standard,0,weekday,0,SYNTHETIC,clear,0
+2025-01-15,lunch,masala_dosa,28,26,2,0,,standard,0,weekday,0,SYNTHETIC,clear,0
+2025-01-15,lunch,veg_meals,42,42,0,0,,standard,0,weekday,0,SYNTHETIC,clear,0
+2025-01-15,lunch,lemon_rice,27,27,0,0,,standard,0,weekday,0,SYNTHETIC,clear,0
+2025-01-15,lunch,samosa,41,41,0,0,,standard,0,weekday,0,SYNTHETIC,clear,0
+2025-01-15,lunch,tea,52,37,13,2,quality hold,standard,0,weekday,0,SYNTHETIC,clear,0
+2025-01-16,lunch,idli,39,28,9,2,quality hold,standard,0,weekday,0,SYNTHETIC,cloudy,0
+2025-01-16,lunch,masala_dosa,31,31,0,0,,standard,0,weekday,0,SYNTHETIC,cloudy,0
+2025-01-16,lunch,veg_meals,44,38,5,1,quality hold,standard,0,weekday,0,SYNTHETIC,cloudy,0
+2025-01-16,lunch,lemon_rice,32,22,5,5,quality hold,standard,0,weekday,0,SYNTHETIC,cloudy,0
+2025-01-16,lunch,samosa,33,33,0,0,,standard,0,weekday,0,SYNTHETIC,cloudy,0
+2025-01-16,lunch,tea,35,33,2,0,,standard,0,weekday,0,SYNTHETIC,cloudy,0
+2025-01-17,lunch,idli,37,26,9,2,quality hold,standard,0,friday,0,SYNTHETIC,cloudy,0
+2025-01-17,lunch,masala_dosa,29,29,0,0,,standard,0,friday,0,SYNTHETIC,cloudy,0
+2025-01-17,lunch,veg_meals,48,33,12,3,quality hold,standard,0,friday,0,SYNTHETIC,cloudy,0
+2025-01-17,lunch,lemon_rice,35,35,0,0,,standard,0,friday,0,SYNTHETIC,cloudy,0
+2025-01-17,lunch,samosa,40,36,4,0,,standard,0,friday,0,SYNTHETIC,cloudy,0
+2025-01-17,lunch,tea,54,44,9,1,quality hold,standard,0,friday,0,SYNTHETIC,cloudy,0
+2025-01-18,lunch,idli,33,28,5,0,,standard,0,weekend,0,SYNTHETIC,clear,0
+2025-01-18,lunch,masala_dosa,29,29,0,0,,standard,0,weekend,0,SYNTHETIC,clear,0
+2025-01-18,lunch,veg_meals,39,28,10,1,quality hold,standard,0,weekend,0,SYNTHETIC,clear,0
+2025-01-18,lunch,lemon_rice,26,26,0,0,,standard,0,weekend,0,SYNTHETIC,clear,0
+2025-01-18,lunch,samosa,30,26,4,0,,standard,0,weekend,0,SYNTHETIC,clear,0
+2025-01-18,lunch,tea,40,40,0,0,,standard,0,weekend,0,SYNTHETIC,clear,0
+2025-01-19,lunch,idli,28,28,0,0,,standard,0,weekend,0,SYNTHETIC,rain,0
+2025-01-19,lunch,masala_dosa,22,22,0,0,,standard,0,weekend,0,SYNTHETIC,rain,0
+2025-01-19,lunch,veg_meals,31,31,0,0,,standard,0,weekend,0,SYNTHETIC,rain,0
+2025-01-19,lunch,lemon_rice,19,19,0,0,,standard,0,weekend,0,SYNTHETIC,rain,0
+2025-01-19,lunch,samosa,21,21,0,0,,standard,0,weekend,0,SYNTHETIC,rain,0
+2025-01-19,lunch,tea,42,42,0,0,,standard,0,weekend,0,SYNTHETIC,rain,0
+2025-01-20,lunch,idli,40,39,1,0,,standard,0,weekday,0,SYNTHETIC,clear,0
+2025-01-20,lunch,masala_dosa,30,22,7,1,quality hold,standard,0,weekday,0,SYNTHETIC,clear,0
+2025-01-20,lunch,veg_meals,45,40,5,0,,standard,0,weekday,0,SYNTHETIC,clear,0
+2025-01-20,lunch,lemon_rice,28,28,0,0,,standard,0,weekday,0,SYNTHETIC,clear,0
+2025-01-20,lunch,samosa,38,32,6,0,,standard,0,weekday,0,SYNTHETIC,clear,0
+2025-01-20,lunch,tea,45,45,0,0,,standard,0,weekday,0,SYNTHETIC,clear,0
+2025-01-21,lunch,idli,46,36,7,3,quality hold,standard,0,weekday,0,SYNTHETIC,rain,0
+2025-01-21,lunch,masala_dosa,25,25,0,0,,,0,weekday,0,SYNTHETIC,rain,0
+2025-01-21,lunch,veg_meals,39,36,3,0,,standard,0,weekday,0,SYNTHETIC,rain,0
+2025-01-21,lunch,lemon_rice,23,23,0,0,,standard,0,weekday,0,SYNTHETIC,rain,0
+2025-01-21,lunch,samosa,35,30,5,0,,standard,0,weekday,0,SYNTHETIC,rain,0
+2025-01-21,lunch,tea,41,40,1,0,,standard,0,weekday,0,SYNTHETIC,rain,0
+2025-01-22,lunch,idli,39,39,0,0,,standard,0,weekday,0,SYNTHETIC,clear,0
+2025-01-22,lunch,masala_dosa,32,29,3,0,,standard,0,weekday,0,SYNTHETIC,clear,0
+2025-01-22,lunch,veg_meals,42,42,0,0,,standard,0,weekday,0,SYNTHETIC,clear,0
+2025-01-22,lunch,lemon_rice,32,32,0,0,,standard,0,weekday,0,SYNTHETIC,clear,0
+2025-01-22,lunch,samosa,41,35,6,0,,standard,0,weekday,0,SYNTHETIC,clear,0
+2025-01-22,lunch,tea,38,26,7,5,quality hold,standard,0,weekday,0,SYNTHETIC,clear,0
+2025-01-23,lunch,idli,34,34,0,0,,standard,0,weekday,0,SYNTHETIC,clear,0
+2025-01-23,lunch,masala_dosa,35,35,0,0,,standard,0,weekday,0,SYNTHETIC,clear,0
+2025-01-23,lunch,veg_meals,45,45,0,0,,standard,0,weekday,0,SYNTHETIC,clear,0
+2025-01-23,lunch,lemon_rice,32,30,2,0,,standard,0,weekday,0,SYNTHETIC,clear,0
+2025-01-23,lunch,samosa,36,36,0,0,,standard,0,weekday,0,SYNTHETIC,clear,0
+2025-01-23,lunch,tea,44,39,5,0,,standard,0,weekday,0,SYNTHETIC,clear,0
+2025-01-24,lunch,idli,38,36,2,0,,standard,0,friday,0,SYNTHETIC,clear,0
+2025-01-24,lunch,masala_dosa,39,26,11,2,quality hold,standard,0,friday,0,SYNTHETIC,clear,0
+2025-01-24,lunch,veg_meals,46,40,6,0,,standard,0,friday,0,SYNTHETIC,clear,0
+2025-01-24,lunch,lemon_rice,29,29,0,0,,standard,0,friday,0,SYNTHETIC,clear,0
+2025-01-24,lunch,samosa,40,37,3,0,,standard,0,friday,0,SYNTHETIC,clear,0
+2025-01-24,lunch,tea,49,49,0,0,,standard,0,friday,0,SYNTHETIC,clear,0
+2025-01-25,lunch,idli,40,38,2,0,,standard,1,weekend,0,SYNTHETIC,clear,0
+2025-01-25,lunch,masala_dosa,32,32,0,0,,standard,1,weekend,0,SYNTHETIC,clear,0
+2025-01-25,lunch,veg_meals,52,45,7,0,,standard,1,weekend,0,SYNTHETIC,,0
+2025-01-25,lunch,lemon_rice,30,30,0,0,,standard,1,weekend,0,SYNTHETIC,clear,0
+2025-01-25,lunch,samosa,39,27,9,3,quality hold,standard,1,weekend,0,SYNTHETIC,clear,0
+2025-01-25,lunch,tea,59,59,0,0,,standard,1,weekend,0,SYNTHETIC,clear,0
+2025-01-26,lunch,idli,23,23,0,0,,standard,0,weekend,0,SYNTHETIC,clear,0
+2025-01-26,lunch,masala_dosa,25,25,0,0,,standard,0,weekend,0,SYNTHETIC,clear,0
+2025-01-26,lunch,veg_meals,31,23,8,0,,standard,0,weekend,0,SYNTHETIC,clear,0
+2025-01-26,lunch,lemon_rice,23,23,0,0,,standard,0,weekend,0,SYNTHETIC,clear,0
+2025-01-26,lunch,samosa,25,25,0,0,,standard,0,weekend,0,SYNTHETIC,clear,0
+2025-01-26,lunch,tea,32,32,0,0,,standard,0,weekend,0,SYNTHETIC,clear,0
+2025-01-27,lunch,idli,43,32,8,3,quality hold,standard,0,weekday,0,SYNTHETIC,clear,0
+2025-01-27,lunch,masala_dosa,27,27,0,0,,standard,0,weekday,0,SYNTHETIC,clear,0
+2025-01-27,lunch,veg_meals,47,47,0,0,,standard,0,weekday,0,SYNTHETIC,clear,0
+2025-01-27,lunch,lemon_rice,27,27,0,0,,standard,0,weekday,0,SYNTHETIC,clear,0
+2025-01-27,lunch,samosa,35,35,0,0,,standard,0,weekday,0,SYNTHETIC,clear,0
+2025-01-27,lunch,tea,45,41,3,1,quality hold,standard,0,weekday,0,SYNTHETIC,clear,0
+2025-01-28,lunch,idli,33,33,0,0,,standard,0,weekday,0,SYNTHETIC,clear,0
+2025-01-28,lunch,masala_dosa,34,26,8,0,,standard,0,weekday,0,SYNTHETIC,clear,0
+2025-01-28,lunch,veg_meals,41,41,0,0,,standard,0,weekday,0,SYNTHETIC,clear,0
+2025-01-28,lunch,lemon_rice,24,24,0,0,,standard,0,weekday,0,SYNTHETIC,clear,0
+2025-01-28,lunch,samosa,36,30,6,0,,standard,0,weekday,0,SYNTHETIC,clear,0
+2025-01-28,lunch,tea,50,45,4,1,quality hold,standard,0,weekday,0,SYNTHETIC,clear,0
+2025-01-29,lunch,idli,32,32,0,0,,standard,0,weekday,0,SYNTHETIC,clear,0
+2025-01-29,lunch,masala_dosa,33,33,0,0,,standard,0,weekday,0,SYNTHETIC,clear,0
+2025-01-29,lunch,veg_meals,41,41,0,0,,standard,0,weekday,0,SYNTHETIC,clear,0
+2025-01-29,lunch,lemon_rice,25,22,3,0,,standard,0,weekday,0,SYNTHETIC,clear,0
+2025-01-29,lunch,samosa,29,29,0,0,,,0,weekday,0,SYNTHETIC,clear,0
+2025-01-29,lunch,tea,44,44,0,0,,standard,0,weekday,0,SYNTHETIC,clear,0
+2025-01-30,lunch,idli,32,32,0,0,,standard,0,weekday,0,SYNTHETIC,clear,0
+2025-01-30,lunch,masala_dosa,29,29,0,0,,standard,0,weekday,0,SYNTHETIC,clear,0
+2025-01-30,lunch,veg_meals,43,28,12,3,quality hold,standard,0,weekday,0,SYNTHETIC,clear,0
+2025-01-30,lunch,lemon_rice,31,28,3,0,,standard,0,weekday,0,SYNTHETIC,clear,0
+2025-01-30,lunch,samosa,30,30,0,0,,standard,0,weekday,0,SYNTHETIC,clear,0
+2025-01-30,lunch,tea,37,29,5,3,quality hold,standard,0,weekday,0,SYNTHETIC,clear,0
+2025-01-31,lunch,idli,39,39,0,0,,standard,0,friday,0,SYNTHETIC,clear,0
+2025-01-31,lunch,masala_dosa,29,26,3,0,,standard,0,friday,0,SYNTHETIC,clear,0
+2025-01-31,lunch,veg_meals,46,46,0,0,,standard,0,friday,0,SYNTHETIC,clear,0
+2025-01-31,lunch,lemon_rice,34,34,0,0,,standard,0,friday,0,SYNTHETIC,clear,0
+2025-01-31,lunch,samosa,38,34,4,0,,standard,0,friday,0,SYNTHETIC,clear,0
+2025-01-31,lunch,tea,42,40,1,1,quality hold,standard,0,friday,0,SYNTHETIC,clear,0
+2025-02-01,lunch,idli,38,36,2,0,,standard,0,weekend,0,SYNTHETIC,clear,0
+2025-02-01,lunch,masala_dosa,27,24,3,0,,standard,0,weekend,0,SYNTHETIC,clear,0
+2025-02-01,lunch,veg_meals,36,36,0,0,,standard,0,weekend,0,SYNTHETIC,clear,0
+2025-02-01,lunch,lemon_rice,25,22,3,0,,standard,0,weekend,0,SYNTHETIC,clear,0
+2025-02-01,lunch,samosa,29,25,4,0,,standard,0,weekend,0,SYNTHETIC,clear,0
+2025-02-01,lunch,tea,41,18,20,3,quality hold,standard,0,weekend,0,SYNTHETIC,clear,0
+2025-02-02,lunch,idli,24,24,0,0,,standard,0,weekend,0,SYNTHETIC,clear,0
+2025-02-02,lunch,masala_dosa,28,28,0,0,,standard,0,weekend,0,SYNTHETIC,clear,0
+2025-02-02,lunch,veg_meals,32,25,7,0,,standard,0,weekend,0,SYNTHETIC,clear,0
+2025-02-02,lunch,lemon_rice,26,25,0,1,quality hold,standard,0,weekend,0,SYNTHETIC,clear,0
+2025-02-02,lunch,samosa,31,31,0,0,,standard,0,weekend,0,SYNTHETIC,clear,0
+2025-02-02,lunch,tea,39,38,1,0,,standard,0,weekend,0,SYNTHETIC,clear,0
+2025-02-03,lunch,idli,41,41,0,0,,standard,0,weekday,0,SYNTHETIC,clear,0
+2025-02-03,lunch,masala_dosa,33,33,0,0,,standard,0,weekday,0,SYNTHETIC,clear,0
+2025-02-03,lunch,veg_meals,44,34,9,1,quality hold,standard,0,weekday,0,SYNTHETIC,clear,0
+2025-02-03,lunch,lemon_rice,33,30,2,1,quality hold,standard,0,weekday,0,SYNTHETIC,clear,0
+2025-02-03,lunch,samosa,40,40,0,0,,standard,0,weekday,0,SYNTHETIC,clear,0
+2025-02-03,lunch,tea,41,41,0,0,,standard,0,weekday,0,SYNTHETIC,clear,0
+2025-02-04,lunch,idli,36,28,6,2,quality hold,standard,0,weekday,0,SYNTHETIC,clear,0
+2025-02-04,lunch,masala_dosa,27,27,0,0,,standard,0,weekday,0,SYNTHETIC,clear,0
+2025-02-04,lunch,veg_meals,44,44,0,0,,standard,0,weekday,0,SYNTHETIC,clear,0
+2025-02-04,lunch,lemon_rice,32,32,0,0,,standard,0,weekday,0,SYNTHETIC,clear,0
+2025-02-04,lunch,samosa,31,31,0,0,,standard,0,weekday,0,SYNTHETIC,clear,0
+2025-02-04,lunch,tea,44,44,0,0,,standard,0,weekday,0,SYNTHETIC,clear,0
+2025-02-05,lunch,idli,35,35,0,0,,standard,0,weekday,0,SYNTHETIC,clear,0
+2025-02-05,lunch,masala_dosa,35,25,9,1,quality hold,standard,0,weekday,0,SYNTHETIC,clear,0
+2025-02-05,lunch,veg_meals,48,48,0,0,,standard,0,weekday,0,SYNTHETIC,clear,0
+2025-02-05,lunch,lemon_rice,31,31,0,0,,standard,0,weekday,0,SYNTHETIC,clear,0
+2025-02-05,lunch,samosa,39,39,0,0,,standard,0,weekday,0,SYNTHETIC,clear,0
+2025-02-05,lunch,tea,48,31,15,2,quality hold,standard,0,weekday,0,SYNTHETIC,clear,0
+2025-02-06,lunch,idli,32,32,0,0,,standard,0,weekday,0,SYNTHETIC,cloudy,0
+2025-02-06,lunch,masala_dosa,26,26,0,0,,standard,0,weekday,0,SYNTHETIC,cloudy,0
+2025-02-06,lunch,veg_meals,42,42,0,0,,standard,0,weekday,0,SYNTHETIC,cloudy,0
+2025-02-06,lunch,lemon_rice,23,23,0,0,,standard,0,weekday,0,SYNTHETIC,cloudy,0
+2025-02-06,lunch,samosa,33,33,0,0,,standard,0,weekday,0,SYNTHETIC,cloudy,0
+2025-02-06,lunch,tea,38,29,7,2,quality hold,standard,0,weekday,0,SYNTHETIC,cloudy,0
+2025-02-07,lunch,idli,42,42,0,0,,standard,0,friday,0,SYNTHETIC,rain,0
+2025-02-07,lunch,masala_dosa,33,31,1,1,quality hold,standard,0,friday,0,SYNTHETIC,rain,0
+2025-02-07,lunch,veg_meals,34,34,0,0,,standard,0,friday,0,SYNTHETIC,rain,0
+2025-02-07,lunch,lemon_rice,31,29,2,0,,standard,0,friday,0,SYNTHETIC,rain,0
+2025-02-07,lunch,samosa,29,29,0,0,,standard,0,friday,0,SYNTHETIC,rain,0
+2025-02-07,lunch,tea,59,53,5,1,quality hold,standard,0,friday,0,SYNTHETIC,rain,0
+2025-02-08,lunch,idli,38,33,5,0,,standard,0,weekend,0,SYNTHETIC,clear,0
+2025-02-08,lunch,masala_dosa,27,27,0,0,,standard,0,weekend,0,SYNTHETIC,clear,0
+2025-02-08,lunch,veg_meals,39,33,4,2,quality hold,standard,0,weekend,0,SYNTHETIC,clear,0
+2025-02-08,lunch,lemon_rice,29,17,10,2,quality hold,standard,0,weekend,0,SYNTHETIC,clear,0
+2025-02-08,lunch,samosa,34,28,6,0,,standard,0,weekend,0,SYNTHETIC,clear,0
+2025-02-08,lunch,tea,38,37,1,0,,standard,0,weekend,0,SYNTHETIC,clear,0
+2025-02-09,lunch,idli,20,20,0,0,,standard,0,weekend,0,SYNTHETIC,clear,1
+2025-02-09,lunch,masala_dosa,19,17,2,0,,standard,0,weekend,0,SYNTHETIC,clear,1
+2025-02-09,lunch,veg_meals,26,23,3,0,,standard,0,weekend,0,SYNTHETIC,clear,1
+2025-02-09,lunch,lemon_rice,17,16,1,0,,standard,0,weekend,0,SYNTHETIC,clear,1
+2025-02-09,lunch,samosa,23,23,0,0,,standard,0,weekend,0,SYNTHETIC,clear,1
+2025-02-09,lunch,tea,27,27,0,0,,standard,0,weekend,0,SYNTHETIC,clear,1
+2025-02-10,lunch,idli,24,24,0,0,,standard,0,weekday,0,SYNTHETIC,cloudy,1
+2025-02-10,lunch,masala_dosa,26,26,0,0,,standard,0,weekday,0,SYNTHETIC,cloudy,1
+2025-02-10,lunch,veg_meals,27,27,0,0,,standard,0,weekday,0,SYNTHETIC,cloudy,1
+2025-02-10,lunch,lemon_rice,19,19,0,0,,standard,0,weekday,0,SYNTHETIC,cloudy,1
+2025-02-10,lunch,samosa,30,30,0,0,,standard,0,weekday,0,SYNTHETIC,cloudy,1
+2025-02-10,lunch,tea,37,34,3,0,,standard,0,weekday,0,SYNTHETIC,cloudy,1
+2025-02-11,lunch,idli,42,28,12,2,quality hold,standard,0,weekday,0,SYNTHETIC,clear,0
+2025-02-11,lunch,masala_dosa,37,30,7,0,,standard,0,weekday,0,SYNTHETIC,clear,0
+2025-02-11,lunch,veg_meals,46,44,1,1,quality hold,standard,0,weekday,0,SYNTHETIC,clear,0
+2025-02-11,lunch,lemon_rice,29,29,0,0,,standard,0,weekday,0,SYNTHETIC,clear,0
+2025-02-11,lunch,samosa,35,31,4,0,,standard,0,weekday,0,SYNTHETIC,clear,0
+2025-02-11,lunch,tea,37,37,0,0,,standard,0,weekday,0,SYNTHETIC,,0
+2025-02-12,lunch,idli,44,40,2,2,quality hold,standard,0,weekday,0,SYNTHETIC,clear,0
+2025-02-12,lunch,masala_dosa,39,33,5,1,quality hold,standard,0,weekday,0,SYNTHETIC,clear,0
+2025-02-12,lunch,veg_meals,42,39,3,0,,standard,0,weekday,0,SYNTHETIC,clear,0
+2025-02-12,lunch,lemon_rice,28,28,0,0,,standard,0,weekday,0,SYNTHETIC,clear,0
+2025-02-12,lunch,samosa,33,32,1,0,,standard,0,weekday,0,SYNTHETIC,clear,0
+2025-02-12,lunch,tea,47,47,0,0,,standard,0,weekday,0,SYNTHETIC,clear,0
+2025-02-13,lunch,idli,40,40,0,0,,standard,0,weekday,0,SYNTHETIC,cloudy,0
+2025-02-13,lunch,masala_dosa,31,24,6,1,quality hold,standard,0,weekday,0,SYNTHETIC,cloudy,0
+2025-02-13,lunch,veg_meals,33,33,0,0,,standard,0,weekday,0,SYNTHETIC,cloudy,0
+2025-02-13,lunch,lemon_rice,31,24,6,1,quality hold,standard,0,weekday,0,SYNTHETIC,cloudy,0
+2025-02-13,lunch,samosa,35,35,0,0,,standard,0,weekday,0,SYNTHETIC,cloudy,0
+2025-02-13,lunch,tea,48,31,15,2,quality hold,standard,0,weekday,0,SYNTHETIC,cloudy,0
+2025-02-14,lunch,idli,46,39,6,1,quality hold,standard,0,friday,0,SYNTHETIC,clear,0
+2025-02-14,lunch,masala_dosa,31,31,0,0,,standard,0,friday,0,SYNTHETIC,clear,0
+2025-02-14,lunch,veg_meals,44,43,1,0,,standard,0,friday,0,SYNTHETIC,clear,0
+2025-02-14,lunch,lemon_rice,26,26,0,0,,standard,0,friday,0,SYNTHETIC,clear,0
+2025-02-14,lunch,samosa,31,31,0,0,,standard,0,friday,0,SYNTHETIC,clear,0
+2025-02-14,lunch,tea,40,40,0,0,,standard,0,friday,0,SYNTHETIC,clear,0
+2025-02-15,lunch,idli,42,41,1,0,,standard,0,weekend,0,SYNTHETIC,rain,0
+2025-02-15,lunch,masala_dosa,23,23,0,0,,standard,0,weekend,0,SYNTHETIC,rain,0
+2025-02-15,lunch,veg_meals,36,36,0,0,,standard,0,weekend,0,SYNTHETIC,rain,0
+2025-02-15,lunch,lemon_rice,29,27,2,0,,standard,0,weekend,0,SYNTHETIC,rain,0
+2025-02-15,lunch,samosa,35,26,7,2,quality hold,standard,0,weekend,0,SYNTHETIC,rain,0
+2025-02-15,lunch,tea,47,47,0,0,,standard,0,weekend,0,SYNTHETIC,rain,0
+2025-02-16,lunch,idli,30,30,0,0,,standard,0,weekend,0,SYNTHETIC,clear,0
+2025-02-16,lunch,masala_dosa,22,16,6,0,,standard,0,weekend,0,SYNTHETIC,clear,0
+2025-02-16,lunch,veg_meals,33,33,0,0,,standard,0,weekend,0,SYNTHETIC,clear,0
+2025-02-16,lunch,lemon_rice,21,21,0,0,,standard,0,weekend,0,SYNTHETIC,clear,0
+2025-02-16,lunch,samosa,26,26,0,0,,standard,0,weekend,0,SYNTHETIC,clear,0
+2025-02-16,lunch,tea,30,30,0,0,,standard,0,weekend,0,SYNTHETIC,clear,0
+2025-02-17,lunch,idli,39,39,0,0,,standard,0,weekday,0,SYNTHETIC,clear,0
+2025-02-17,lunch,masala_dosa,29,29,0,0,,standard,0,weekday,0,SYNTHETIC,clear,0
+2025-02-17,lunch,veg_meals,47,45,2,0,,standard,0,weekday,0,SYNTHETIC,clear,0
+2025-02-17,lunch,lemon_rice,34,34,0,0,,standard,0,weekday,0,SYNTHETIC,clear,0
+2025-02-17,lunch,samosa,31,29,2,0,,standard,0,weekday,0,SYNTHETIC,clear,0
+2025-02-17,lunch,tea,52,42,8,2,quality hold,standard,0,weekday,0,SYNTHETIC,clear,0
+2025-02-18,lunch,idli,47,43,2,2,quality hold,standard,0,weekday,0,SYNTHETIC,rain,0
+2025-02-18,lunch,masala_dosa,31,27,2,2,quality hold,standard,0,weekday,0,SYNTHETIC,rain,0
+2025-02-18,lunch,veg_meals,33,33,0,0,,standard,0,weekday,0,SYNTHETIC,rain,0
+2025-02-18,lunch,lemon_rice,22,22,0,0,,standard,0,weekday,0,SYNTHETIC,rain,0
+2025-02-18,lunch,samosa,38,38,0,0,,standard,0,weekday,0,SYNTHETIC,rain,0
+2025-02-18,lunch,tea,52,52,0,0,,standard,0,weekday,0,SYNTHETIC,rain,0
+2025-02-19,lunch,idli,35,35,0,0,,standard,0,weekday,0,SYNTHETIC,clear,0
+2025-02-19,lunch,masala_dosa,36,36,0,0,,standard,0,weekday,0,SYNTHETIC,clear,0
+2025-02-19,lunch,veg_meals,45,45,0,0,,standard,0,weekday,0,SYNTHETIC,clear,0
+2025-02-19,lunch,lemon_rice,31,31,0,0,,standard,0,weekday,0,SYNTHETIC,clear,0
+2025-02-19,lunch,samosa,41,31,9,1,quality hold,standard,0,weekday,0,SYNTHETIC,clear,0
+2025-02-19,lunch,tea,51,51,0,0,,standard,0,weekday,0,SYNTHETIC,clear,0
+2025-02-20,lunch,idli,43,30,13,0,,standard,0,weekday,0,SYNTHETIC,clear,0
+2025-02-20,lunch,masala_dosa,27,27,0,0,,standard,0,weekday,0,SYNTHETIC,clear,0
+2025-02-20,lunch,veg_meals,39,39,0,0,,standard,0,weekday,0,SYNTHETIC,clear,0
+2025-02-20,lunch,lemon_rice,34,24,8,2,quality hold,standard,0,weekday,0,SYNTHETIC,clear,0
+2025-02-20,lunch,samosa,39,36,3,0,,standard,0,weekday,0,SYNTHETIC,clear,0
+2025-02-20,lunch,tea,49,49,0,0,,standard,0,weekday,0,SYNTHETIC,clear,0
+2025-02-21,lunch,idli,44,39,5,0,,standard,0,friday,0,SYNTHETIC,clear,0
+2025-02-21,lunch,masala_dosa,34,34,0,0,,standard,0,friday,0,SYNTHETIC,clear,0
+2025-02-21,lunch,veg_meals,49,35,11,3,quality hold,standard,0,friday,0,SYNTHETIC,clear,0
+2025-02-21,lunch,lemon_rice,29,29,0,0,,standard,0,friday,0,SYNTHETIC,clear,0
+2025-02-21,lunch,samosa,45,30,14,1,quality hold,standard,0,friday,0,SYNTHETIC,clear,0
+2025-02-21,lunch,tea,42,42,0,0,,standard,0,friday,0,SYNTHETIC,clear,0
+2025-02-22,lunch,idli,38,38,0,0,,standard,0,weekend,0,SYNTHETIC,clear,0
+2025-02-22,lunch,masala_dosa,35,31,4,0,,standard,0,weekend,0,SYNTHETIC,clear,0
+2025-02-22,lunch,veg_meals,33,33,0,0,,standard,0,weekend,0,SYNTHETIC,clear,0
+2025-02-22,lunch,lemon_rice,22,22,0,0,,standard,0,weekend,0,SYNTHETIC,clear,0
+2025-02-22,lunch,samosa,31,31,0,0,,standard,0,weekend,0,SYNTHETIC,clear,0
+2025-02-22,lunch,tea,48,48,0,0,,standard,0,weekend,0,SYNTHETIC,clear,0
+2025-02-23,lunch,idli,38,38,0,0,,standard,0,weekend,0,SYNTHETIC,rain,0
+2025-02-23,lunch,masala_dosa,22,22,0,0,,standard,0,weekend,0,SYNTHETIC,rain,0
+2025-02-23,lunch,veg_meals,24,24,0,0,,standard,0,weekend,0,SYNTHETIC,rain,0
+2025-02-23,lunch,lemon_rice,23,20,3,0,,standard,0,weekend,0,SYNTHETIC,rain,0
+2025-02-23,lunch,samosa,26,26,0,0,,standard,0,weekend,0,SYNTHETIC,rain,0
+2025-02-23,lunch,tea,39,39,0,0,,standard,0,weekend,0,SYNTHETIC,rain,0
+2025-02-24,lunch,idli,34,34,0,0,,standard,0,weekday,0,SYNTHETIC,clear,0
+2025-02-24,lunch,masala_dosa,38,38,0,0,,standard,0,weekday,0,SYNTHETIC,clear,0
+2025-02-24,lunch,veg_meals,40,40,0,0,,standard,0,weekday,0,SYNTHETIC,clear,0
+2025-02-24,lunch,lemon_rice,25,20,4,1,quality hold,standard,0,weekday,0,SYNTHETIC,clear,0
+2025-02-24,lunch,samosa,36,36,0,0,,standard,0,weekday,0,SYNTHETIC,clear,0
+2025-02-24,lunch,tea,45,45,0,0,,standard,0,weekday,0,SYNTHETIC,clear,0
+2025-02-25,lunch,idli,42,28,12,2,quality hold,standard,0,weekday,0,SYNTHETIC,clear,0
+2025-02-25,lunch,masala_dosa,31,31,0,0,,standard,0,weekday,0,SYNTHETIC,clear,0
+2025-02-25,lunch,veg_meals,42,41,1,0,,standard,0,weekday,0,SYNTHETIC,clear,0
+2025-02-25,lunch,lemon_rice,32,24,8,0,,standard,0,weekday,0,SYNTHETIC,clear,0
+2025-02-25,lunch,samosa,31,31,0,0,,standard,0,weekday,0,SYNTHETIC,clear,0
+2025-02-25,lunch,tea,46,45,1,0,,standard,0,weekday,0,SYNTHETIC,clear,0
+2025-02-26,lunch,idli,40,21,18,1,quality hold,standard,0,weekday,0,SYNTHETIC,clear,0
+2025-02-26,lunch,masala_dosa,33,31,2,0,,standard,0,weekday,0,SYNTHETIC,clear,0
+2025-02-26,lunch,veg_meals,37,37,0,0,,standard,0,weekday,0,SYNTHETIC,clear,0
+2025-02-26,lunch,lemon_rice,29,29,0,0,,standard,0,weekday,0,SYNTHETIC,clear,0
+2025-02-26,lunch,samosa,41,41,0,0,,standard,0,weekday,0,SYNTHETIC,clear,0
+2025-02-26,lunch,tea,42,42,0,0,,standard,0,weekday,0,SYNTHETIC,clear,0
+2025-02-27,lunch,idli,36,36,0,0,,standard,0,weekday,0,SYNTHETIC,clear,0
+2025-02-27,lunch,masala_dosa,35,35,0,0,,standard,0,weekday,0,SYNTHETIC,clear,0
+2025-02-27,lunch,veg_meals,39,38,1,0,,standard,0,weekday,0,SYNTHETIC,clear,0
+2025-02-27,lunch,lemon_rice,33,30,2,1,quality hold,standard,0,weekday,0,SYNTHETIC,clear,0
+2025-02-27,lunch,samosa,42,42,0,0,,standard,0,weekday,0,SYNTHETIC,clear,0
+2025-02-27,lunch,tea,47,47,0,0,,standard,0,weekday,0,SYNTHETIC,clear,0
+2025-02-28,lunch,idli,57,57,0,0,,standard,1,friday,0,SYNTHETIC,clear,0
+2025-02-28,lunch,masala_dosa,46,46,0,0,,standard,1,friday,0,SYNTHETIC,clear,0
+2025-02-28,lunch,veg_meals,50,50,0,0,,standard,1,friday,0,SYNTHETIC,clear,0
+2025-02-28,lunch,lemon_rice,36,36,0,0,,standard,1,friday,0,SYNTHETIC,clear,0
+2025-02-28,lunch,samosa,49,49,0,0,,standard,1,friday,0,SYNTHETIC,clear,0
+2025-02-28,lunch,tea,57,57,0,0,,standard,1,friday,0,SYNTHETIC,clear,0
+2025-03-01,lunch,idli,38,38,0,0,,standard,0,weekend,0,SYNTHETIC,clear,0
+2025-03-01,lunch,masala_dosa,29,29,0,0,,standard,0,weekend,0,SYNTHETIC,clear,0
+2025-03-01,lunch,veg_meals,33,33,0,0,,standard,0,weekend,0,SYNTHETIC,clear,0
+2025-03-01,lunch,lemon_rice,28,28,0,0,,standard,0,weekend,0,SYNTHETIC,clear,0
+2025-03-01,lunch,samosa,32,32,0,0,,standard,0,weekend,0,SYNTHETIC,clear,0
+2025-03-01,lunch,tea,49,28,16,5,quality hold,standard,0,weekend,0,SYNTHETIC,clear,0
+2025-03-02,lunch,idli,35,35,0,0,,standard,0,weekend,0,SYNTHETIC,rain,0
+2025-03-02,lunch,masala_dosa,22,22,0,0,,standard,0,weekend,0,SYNTHETIC,rain,0
+2025-03-02,lunch,veg_meals,28,28,0,0,,standard,0,weekend,0,SYNTHETIC,rain,0
+2025-03-02,lunch,lemon_rice,23,23,0,0,,standard,0,weekend,0,SYNTHETIC,rain,0
+2025-03-02,lunch,samosa,29,23,6,0,,standard,0,weekend,0,SYNTHETIC,rain,0
+2025-03-02,lunch,tea,40,40,0,0,,standard,0,weekend,0,SYNTHETIC,rain,0
+2025-03-03,lunch,idli,37,26,10,1,quality hold,standard,0,weekday,0,SYNTHETIC,clear,0
+2025-03-03,lunch,masala_dosa,40,37,2,1,quality hold,standard,0,weekday,0,SYNTHETIC,clear,0
+2025-03-03,lunch,veg_meals,35,35,0,0,,standard,0,weekday,0,SYNTHETIC,clear,0
+2025-03-03,lunch,lemon_rice,29,29,0,0,,standard,0,weekday,0,SYNTHETIC,clear,0
+2025-03-03,lunch,samosa,43,35,8,0,,standard,0,weekday,0,SYNTHETIC,clear,0
+2025-03-03,lunch,tea,41,41,0,0,,standard,0,weekday,0,SYNTHETIC,clear,0
+2025-03-04,lunch,idli,38,37,1,0,,standard,0,weekday,0,SYNTHETIC,clear,0
+2025-03-04,lunch,masala_dosa,35,35,0,0,,standard,0,weekday,0,SYNTHETIC,clear,0
+2025-03-04,lunch,veg_meals,37,37,0,0,,standard,0,weekday,0,SYNTHETIC,clear,0
+2025-03-04,lunch,lemon_rice,32,32,0,0,,standard,0,weekday,0,SYNTHETIC,clear,0
+2025-03-04,lunch,samosa,30,30,0,0,,standard,0,weekday,0,SYNTHETIC,clear,0
+2025-03-04,lunch,tea,54,42,10,2,quality hold,standard,0,weekday,0,SYNTHETIC,clear,0
+2025-03-05,lunch,idli,34,34,0,0,,standard,0,weekday,0,SYNTHETIC,clear,0
+2025-03-05,lunch,masala_dosa,32,32,0,0,,standard,0,weekday,0,SYNTHETIC,clear,0
+2025-03-05,lunch,veg_meals,46,38,6,2,quality hold,standard,0,weekday,0,SYNTHETIC,clear,0
+2025-03-05,lunch,lemon_rice,31,31,0,0,,standard,0,weekday,0,SYNTHETIC,clear,0
+2025-03-05,lunch,samosa,43,26,16,1,quality hold,standard,0,weekday,0,SYNTHETIC,clear,0
+2025-03-05,lunch,tea,50,44,4,2,quality hold,standard,0,weekday,0,SYNTHETIC,clear,0
+2025-03-06,lunch,idli,42,42,0,0,,standard,0,weekday,0,SYNTHETIC,rain,0
+2025-03-06,lunch,masala_dosa,27,16,9,2,quality hold,standard,0,weekday,0,SYNTHETIC,rain,0
+2025-03-06,lunch,veg_meals,43,38,3,2,quality hold,standard,0,weekday,0,SYNTHETIC,rain,0
+2025-03-06,lunch,lemon_rice,25,25,0,0,,standard,0,weekday,0,SYNTHETIC,rain,0
+2025-03-06,lunch,samosa,36,36,0,0,,standard,0,weekday,0,SYNTHETIC,rain,0
+2025-03-06,lunch,tea,44,44,0,0,,standard,0,weekday,0,SYNTHETIC,rain,0
+2025-03-07,lunch,idli,45,34,11,0,,standard,0,friday,0,SYNTHETIC,clear,0
+2025-03-07,lunch,masala_dosa,35,35,0,0,,standard,0,friday,0,SYNTHETIC,clear,0
+2025-03-07,lunch,veg_meals,38,38,0,0,,standard,0,friday,0,SYNTHETIC,clear,0
+2025-03-07,lunch,lemon_rice,33,33,0,0,,standard,0,friday,0,SYNTHETIC,clear,0
+2025-03-07,lunch,samosa,34,33,0,1,quality hold,standard,0,friday,0,SYNTHETIC,clear,0
+2025-03-07,lunch,tea,55,55,0,0,,standard,0,friday,0,SYNTHETIC,clear,0
+2025-03-08,lunch,idli,38,35,3,0,,standard,0,weekend,0,SYNTHETIC,clear,0
+2025-03-08,lunch,masala_dosa,35,31,4,0,,standard,0,weekend,0,SYNTHETIC,clear,0
+2025-03-08,lunch,veg_meals,40,40,0,0,,standard,0,weekend,0,SYNTHETIC,clear,0
+2025-03-08,lunch,lemon_rice,29,28,0,1,quality hold,standard,0,weekend,0,SYNTHETIC,clear,0
+2025-03-08,lunch,samosa,38,34,4,0,,standard,0,weekend,0,SYNTHETIC,clear,0
+2025-03-08,lunch,tea,39,39,0,0,,standard,0,weekend,0,SYNTHETIC,clear,0
+2025-03-09,lunch,idli,31,23,8,0,,standard,0,weekend,0,SYNTHETIC,clear,0
+2025-03-09,lunch,masala_dosa,27,25,2,0,,standard,0,weekend,0,SYNTHETIC,clear,0
+2025-03-09,lunch,veg_meals,27,27,0,0,,standard,0,weekend,0,SYNTHETIC,clear,0
+2025-03-09,lunch,lemon_rice,26,26,0,0,,standard,0,weekend,0,SYNTHETIC,clear,0
+2025-03-09,lunch,samosa,24,24,0,0,,standard,0,weekend,0,SYNTHETIC,clear,0
+2025-03-09,lunch,tea,38,38,0,0,,standard,0,weekend,0,SYNTHETIC,clear,0
+2025-03-10,lunch,idli,45,44,1,0,,standard,0,weekday,0,SYNTHETIC,clear,0
+2025-03-10,lunch,masala_dosa,37,37,0,0,,standard,0,weekday,0,SYNTHETIC,clear,0
+2025-03-10,lunch,veg_meals,42,42,0,0,,standard,0,weekday,0,SYNTHETIC,clear,0
+2025-03-10,lunch,lemon_rice,26,26,0,0,,standard,0,weekday,0,SYNTHETIC,clear,0
+2025-03-10,lunch,samosa,43,29,14,0,,standard,0,weekday,0,SYNTHETIC,clear,0
+2025-03-10,lunch,tea,54,34,17,3,quality hold,standard,0,weekday,0,SYNTHETIC,clear,0
+2025-03-11,lunch,idli,36,34,2,0,,standard,0,weekday,0,SYNTHETIC,cloudy,0
+2025-03-11,lunch,masala_dosa,29,26,3,0,,standard,0,weekday,0,SYNTHETIC,cloudy,0
+2025-03-11,lunch,veg_meals,46,46,0,0,,standard,0,weekday,0,SYNTHETIC,cloudy,0
+2025-03-11,lunch,lemon_rice,33,33,0,0,,standard,0,weekday,0,SYNTHETIC,cloudy,0
+2025-03-11,lunch,samosa,40,40,0,0,,standard,0,weekday,0,SYNTHETIC,cloudy,0
+2025-03-11,lunch,tea,39,39,0,0,,standard,0,weekday,0,SYNTHETIC,cloudy,0
+2025-03-12,lunch,idli,40,40,0,0,,standard,0,weekday,0,SYNTHETIC,cloudy,0
+2025-03-12,lunch,masala_dosa,38,37,1,0,,standard,0,weekday,0,SYNTHETIC,cloudy,0
+2025-03-12,lunch,veg_meals,40,40,0,0,,standard,0,weekday,0,SYNTHETIC,cloudy,0
+2025-03-12,lunch,lemon_rice,29,25,4,0,,standard,0,weekday,0,SYNTHETIC,cloudy,0
+2025-03-12,lunch,samosa,32,32,0,0,,standard,0,weekday,0,SYNTHETIC,cloudy,0
+2025-03-12,lunch,tea,46,41,4,1,quality hold,standard,0,weekday,0,SYNTHETIC,cloudy,0
+2025-03-13,lunch,idli,31,31,0,0,,standard,0,weekday,0,SYNTHETIC,clear,0
+2025-03-13,lunch,masala_dosa,31,31,0,0,,standard,0,weekday,0,SYNTHETIC,clear,0
+2025-03-13,lunch,veg_meals,36,36,0,0,,standard,0,weekday,0,SYNTHETIC,clear,0
+2025-03-13,lunch,lemon_rice,34,32,2,0,,standard,0,weekday,0,SYNTHETIC,clear,0
+2025-03-13,lunch,samosa,33,33,0,0,,standard,0,weekday,0,SYNTHETIC,clear,0
+2025-03-13,lunch,tea,42,42,0,0,,standard,0,weekday,0,SYNTHETIC,clear,0
+2025-03-14,lunch,idli,35,33,1,1,quality hold,standard,0,friday,0,SYNTHETIC,clear,0
+2025-03-14,lunch,masala_dosa,36,36,0,0,,standard,0,friday,0,SYNTHETIC,clear,0
+2025-03-14,lunch,veg_meals,42,42,0,0,,standard,0,friday,0,SYNTHETIC,clear,0
+2025-03-14,lunch,lemon_rice,35,33,2,0,,standard,0,friday,0,SYNTHETIC,clear,0
+2025-03-14,lunch,samosa,34,28,5,1,quality hold,standard,0,friday,0,SYNTHETIC,clear,0
+2025-03-14,lunch,tea,57,47,8,2,quality hold,standard,0,friday,0,SYNTHETIC,clear,0
+2025-03-15,lunch,idli,42,29,11,2,quality hold,standard,0,weekend,0,SYNTHETIC,rain,0
+2025-03-15,lunch,masala_dosa,25,25,0,0,,standard,0,weekend,0,SYNTHETIC,rain,0
+2025-03-15,lunch,veg_meals,35,34,1,0,,standard,0,weekend,0,SYNTHETIC,rain,0
+2025-03-15,lunch,lemon_rice,21,21,0,0,,standard,0,weekend,0,SYNTHETIC,rain,0
+2025-03-15,lunch,samosa,28,28,0,0,,standard,0,weekend,0,SYNTHETIC,rain,0
+2025-03-15,lunch,tea,41,36,5,0,,standard,0,weekend,0,SYNTHETIC,rain,0
+2025-03-16,lunch,idli,23,19,5,0,,standard,0,weekend,0,SYNTHETIC,clear,1
+2025-03-16,lunch,masala_dosa,22,21,1,0,,standard,0,weekend,0,SYNTHETIC,clear,1
+2025-03-16,lunch,veg_meals,27,22,6,0,,standard,0,weekend,0,SYNTHETIC,clear,1
+2025-03-16,lunch,lemon_rice,18,18,0,0,,standard,0,weekend,0,SYNTHETIC,clear,1
+2025-03-16,lunch,samosa,19,19,0,0,,standard,0,weekend,0,SYNTHETIC,clear,1
+2025-03-16,lunch,tea,30,26,3,1,quality hold,standard,0,weekend,0,SYNTHETIC,clear,1
+2025-03-17,lunch,idli,31,30,1,0,,standard,0,weekday,0,SYNTHETIC,clear,1
+2025-03-17,lunch,masala_dosa,24,19,5,0,,standard,0,weekday,0,SYNTHETIC,clear,1
+2025-03-17,lunch,veg_meals,30,27,3,0,,standard,0,weekday,0,SYNTHETIC,clear,1
+2025-03-17,lunch,lemon_rice,26,20,5,1,quality hold,standard,0,weekday,0,SYNTHETIC,clear,1
+2025-03-17,lunch,samosa,24,22,2,0,,standard,0,weekday,0,SYNTHETIC,clear,1
+2025-03-17,lunch,tea,34,34,0,0,,standard,0,weekday,0,SYNTHETIC,clear,1
+2025-03-18,lunch,idli,33,33,0,0,,standard,0,weekday,0,SYNTHETIC,clear,0
+2025-03-18,lunch,masala_dosa,27,27,0,0,,standard,0,weekday,0,SYNTHETIC,clear,0
+2025-03-18,lunch,veg_meals,48,48,0,0,,standard,0,weekday,0,SYNTHETIC,clear,0
+2025-03-18,lunch,lemon_rice,34,34,0,0,,standard,0,weekday,0,SYNTHETIC,clear,0
+2025-03-18,lunch,samosa,38,30,7,1,quality hold,standard,0,weekday,0,SYNTHETIC,clear,0
+2025-03-18,lunch,tea,52,47,5,0,,standard,0,weekday,0,SYNTHETIC,clear,0
+2025-03-19,lunch,idli,39,39,0,0,,standard,0,weekday,0,SYNTHETIC,rain,0
+2025-03-19,lunch,masala_dosa,32,29,3,0,,standard,0,weekday,0,SYNTHETIC,rain,0
+2025-03-19,lunch,veg_meals,34,34,0,0,,standard,0,weekday,0,SYNTHETIC,rain,0
+2025-03-19,lunch,lemon_rice,27,26,1,0,,standard,0,weekday,0,SYNTHETIC,rain,0
+2025-03-19,lunch,samosa,33,29,2,2,quality hold,standard,0,weekday,0,SYNTHETIC,rain,0
+2025-03-19,lunch,tea,56,56,0,0,,standard,0,weekday,0,SYNTHETIC,rain,0
+2025-03-20,lunch,idli,36,36,0,0,,standard,0,weekday,0,SYNTHETIC,cloudy,0
+2025-03-20,lunch,masala_dosa,35,35,0,0,,standard,0,weekday,0,SYNTHETIC,cloudy,0
+2025-03-20,lunch,veg_meals,36,36,0,0,,standard,0,weekday,0,SYNTHETIC,cloudy,0
+2025-03-20,lunch,lemon_rice,28,25,3,0,,standard,0,weekday,0,SYNTHETIC,cloudy,0
+2025-03-20,lunch,samosa,31,19,11,1,quality hold,standard,0,weekday,0,SYNTHETIC,cloudy,0
+2025-03-20,lunch,tea,54,43,9,2,quality hold,standard,0,weekday,0,SYNTHETIC,cloudy,0
+2025-03-21,lunch,idli,44,44,0,0,,standard,0,friday,0,SYNTHETIC,cloudy,0
+2025-03-21,lunch,masala_dosa,39,39,0,0,,standard,0,friday,0,SYNTHETIC,cloudy,0
+2025-03-21,lunch,veg_meals,48,48,0,0,,standard,0,friday,0,SYNTHETIC,cloudy,0
+2025-03-21,lunch,lemon_rice,38,25,11,2,quality hold,standard,0,friday,0,SYNTHETIC,cloudy,0
+2025-03-21,lunch,samosa,33,33,0,0,,standard,0,friday,0,SYNTHETIC,cloudy,0
+2025-03-21,lunch,tea,43,43,0,0,,standard,0,friday,0,SYNTHETIC,cloudy,0
+2025-03-22,lunch,idli,40,40,0,0,,standard,0,weekend,0,SYNTHETIC,clear,0
+2025-03-22,lunch,masala_dosa,29,28,1,0,,standard,0,weekend,0,SYNTHETIC,clear,0
+2025-03-22,lunch,veg_meals,36,36,0,0,,standard,0,weekend,0,SYNTHETIC,clear,0
+2025-03-22,lunch,lemon_rice,28,28,0,0,,standard,0,weekend,0,SYNTHETIC,clear,0
+2025-03-22,lunch,samosa,29,29,0,0,,standard,0,weekend,0,SYNTHETIC,clear,0
+2025-03-22,lunch,tea,37,37,0,0,,standard,0,weekend,0,SYNTHETIC,clear,0
+2025-03-23,lunch,idli,35,23,12,0,,standard,0,weekend,0,SYNTHETIC,clear,0
+2025-03-23,lunch,masala_dosa,25,25,0,0,,standard,0,weekend,0,SYNTHETIC,clear,0
+2025-03-23,lunch,veg_meals,32,32,0,0,,standard,0,weekend,0,SYNTHETIC,clear,0
+2025-03-23,lunch,lemon_rice,23,23,0,0,,standard,0,weekend,0,SYNTHETIC,clear,0
+2025-03-23,lunch,samosa,31,31,0,0,,standard,0,weekend,0,SYNTHETIC,clear,0
+2025-03-23,lunch,tea,41,41,0,0,,standard,0,weekend,0,SYNTHETIC,clear,0
+2025-03-24,lunch,idli,46,46,0,0,,standard,0,weekday,0,SYNTHETIC,cloudy,0
+2025-03-24,lunch,masala_dosa,34,34,0,0,,standard,0,weekday,0,SYNTHETIC,cloudy,0
+2025-03-24,lunch,veg_meals,41,22,16,3,quality hold,standard,0,weekday,0,SYNTHETIC,cloudy,0
+2025-03-24,lunch,lemon_rice,28,28,0,0,,standard,0,weekday,0,SYNTHETIC,cloudy,0
+2025-03-24,lunch,samosa,40,27,13,0,,standard,0,weekday,0,SYNTHETIC,cloudy,0
+2025-03-24,lunch,tea,49,49,0,0,,standard,0,weekday,0,SYNTHETIC,cloudy,0
+2025-03-25,lunch,idli,39,39,0,0,,standard,0,weekday,0,SYNTHETIC,clear,0
+2025-03-25,lunch,masala_dosa,39,36,2,1,quality hold,standard,0,weekday,0,SYNTHETIC,clear,0
+2025-03-25,lunch,veg_meals,40,40,0,0,,standard,0,weekday,0,SYNTHETIC,clear,0
+2025-03-25,lunch,lemon_rice,28,27,1,0,,standard,0,weekday,0,SYNTHETIC,clear,0
+2025-03-25,lunch,samosa,41,41,0,0,,standard,0,weekday,0,SYNTHETIC,clear,0
+2025-03-25,lunch,tea,49,49,0,0,,standard,0,weekday,0,SYNTHETIC,clear,0
+2025-03-26,lunch,idli,34,34,0,0,,standard,0,weekday,0,SYNTHETIC,clear,0
+2025-03-26,lunch,masala_dosa,39,38,1,0,,standard,0,weekday,0,SYNTHETIC,clear,0
+2025-03-26,lunch,veg_meals,40,34,6,0,,standard,0,weekday,0,SYNTHETIC,clear,0
+2025-03-26,lunch,lemon_rice,36,34,2,0,,standard,0,weekday,0,SYNTHETIC,clear,0
+2025-03-26,lunch,samosa,36,36,0,0,,standard,0,weekday,0,SYNTHETIC,clear,0
+2025-03-26,lunch,tea,48,48,0,0,,standard,0,weekday,0,SYNTHETIC,clear,0
+2025-03-27,lunch,idli,35,31,3,1,quality hold,standard,0,weekday,0,SYNTHETIC,clear,0
+2025-03-27,lunch,masala_dosa,31,31,0,0,,standard,0,weekday,0,SYNTHETIC,clear,0
+2025-03-27,lunch,veg_meals,40,40,0,0,,standard,0,weekday,0,SYNTHETIC,clear,0
+2025-03-27,lunch,lemon_rice,31,27,3,1,quality hold,standard,0,weekday,0,SYNTHETIC,clear,0
+2025-03-27,lunch,samosa,40,31,8,1,quality hold,standard,0,weekday,0,SYNTHETIC,clear,0
+2025-03-27,lunch,tea,52,41,8,3,quality hold,standard,0,weekday,0,SYNTHETIC,clear,0
+2025-03-28,lunch,idli,53,53,0,0,,standard,0,friday,0,SYNTHETIC,rain,0
+2025-03-28,lunch,masala_dosa,39,31,8,0,,standard,0,friday,0,SYNTHETIC,rain,0
+2025-03-28,lunch,veg_meals,48,44,4,0,,standard,0,friday,0,SYNTHETIC,rain,0
+2025-03-28,lunch,lemon_rice,35,26,8,1,quality hold,standard,0,friday,0,SYNTHETIC,rain,0
+2025-03-28,lunch,samosa,39,36,2,1,quality hold,standard,0,friday,0,SYNTHETIC,rain,0
+2025-03-28,lunch,tea,64,52,10,2,quality hold,standard,0,friday,0,SYNTHETIC,rain,0
+2025-03-29,lunch,idli,45,43,1,1,quality hold,standard,1,weekend,0,SYNTHETIC,clear,0
+2025-03-29,lunch,masala_dosa,45,37,6,2,quality hold,standard,1,weekend,0,SYNTHETIC,clear,0
+2025-03-29,lunch,veg_meals,46,43,1,2,quality hold,standard,1,weekend,0,SYNTHETIC,clear,0
+2025-03-29,lunch,lemon_rice,35,35,0,0,,standard,1,weekend,0,SYNTHETIC,clear,0
+2025-03-29,lunch,samosa,52,50,1,1,quality hold,standard,1,weekend,0,SYNTHETIC,clear,0
+2025-03-29,lunch,tea,53,53,0,0,,standard,1,weekend,0,SYNTHETIC,clear,0
+2025-03-30,lunch,idli,30,28,2,0,,standard,0,weekend,0,SYNTHETIC,clear,0
+2025-03-30,lunch,masala_dosa,24,24,0,0,,standard,0,weekend,0,SYNTHETIC,clear,0
+2025-03-30,lunch,veg_meals,28,28,0,0,,standard,0,weekend,0,SYNTHETIC,clear,0
+2025-03-30,lunch,lemon_rice,23,23,0,0,,standard,0,weekend,0,SYNTHETIC,clear,0
+2025-03-30,lunch,samosa,29,26,3,0,,,0,weekend,0,SYNTHETIC,clear,0
+2025-03-30,lunch,tea,33,33,0,0,,standard,0,weekend,0,SYNTHETIC,clear,0
+2025-03-31,lunch,idli,35,31,4,0,,standard,0,weekday,0,SYNTHETIC,clear,0
+2025-03-31,lunch,masala_dosa,31,31,0,0,,standard,0,weekday,0,SYNTHETIC,clear,0
+2025-03-31,lunch,veg_meals,48,46,2,0,,standard,0,weekday,0,SYNTHETIC,clear,0
+2025-03-31,lunch,lemon_rice,35,32,2,1,quality hold,standard,0,weekday,0,SYNTHETIC,clear,0
+2025-03-31,lunch,samosa,39,39,0,0,,standard,0,weekday,0,SYNTHETIC,clear,0
+2025-03-31,lunch,tea,55,55,0,0,,standard,0,weekday,0,SYNTHETIC,clear,0
+2025-04-01,lunch,idli,45,40,5,0,,standard,0,weekday,0,SYNTHETIC,clear,0
+2025-04-01,lunch,masala_dosa,38,38,0,0,,standard,0,weekday,0,SYNTHETIC,clear,0
+2025-04-01,lunch,veg_meals,49,37,10,2,quality hold,standard,0,weekday,0,SYNTHETIC,clear,0
+2025-04-01,lunch,lemon_rice,32,25,7,0,,standard,0,weekday,0,SYNTHETIC,clear,0
+2025-04-01,lunch,samosa,39,32,6,1,quality hold,standard,0,weekday,0,SYNTHETIC,clear,0
+2025-04-01,lunch,tea,39,39,0,0,,standard,0,weekday,0,SYNTHETIC,clear,0
+2025-04-02,lunch,idli,43,43,0,0,,standard,0,weekday,0,SYNTHETIC,clear,0
+2025-04-02,lunch,masala_dosa,32,32,0,0,,standard,0,weekday,0,SYNTHETIC,clear,0
+2025-04-02,lunch,veg_meals,49,37,11,1,quality hold,standard,0,weekday,0,SYNTHETIC,clear,0
+2025-04-02,lunch,lemon_rice,27,27,0,0,,standard,0,weekday,0,SYNTHETIC,clear,0
+2025-04-02,lunch,samosa,32,32,0,0,,standard,0,weekday,0,SYNTHETIC,clear,0
+2025-04-02,lunch,tea,55,54,1,0,,standard,0,weekday,0,SYNTHETIC,clear,0
+2025-04-03,lunch,idli,41,27,12,2,quality hold,standard,0,weekday,0,SYNTHETIC,clear,0
+2025-04-03,lunch,masala_dosa,35,33,1,1,quality hold,standard,0,weekday,0,SYNTHETIC,clear,0
+2025-04-03,lunch,veg_meals,35,18,15,2,quality hold,standard,0,weekday,0,SYNTHETIC,clear,0
+2025-04-03,lunch,lemon_rice,28,27,1,0,,standard,0,weekday,0,SYNTHETIC,clear,0
+2025-04-03,lunch,samosa,34,32,3,0,,standard,0,weekday,0,SYNTHETIC,clear,0
+2025-04-03,lunch,tea,39,39,0,0,,standard,0,weekday,0,SYNTHETIC,clear,0
+2025-04-04,lunch,idli,44,44,0,0,,standard,0,friday,0,SYNTHETIC,clear,0
+2025-04-04,lunch,masala_dosa,36,31,5,0,,standard,0,friday,0,SYNTHETIC,clear,0
+2025-04-04,lunch,veg_meals,38,38,0,0,,standard,0,friday,0,SYNTHETIC,clear,0
+2025-04-04,lunch,lemon_rice,32,28,3,1,quality hold,standard,0,friday,0,SYNTHETIC,clear,0
+2025-04-04,lunch,samosa,47,37,8,2,quality hold,standard,0,friday,0,SYNTHETIC,clear,0
+2025-04-04,lunch,tea,57,44,10,3,quality hold,standard,0,friday,0,SYNTHETIC,clear,0
+2025-04-05,lunch,idli,41,38,3,0,,standard,0,weekend,0,SYNTHETIC,cloudy,0
+2025-04-05,lunch,masala_dosa,26,26,0,0,,standard,0,weekend,0,SYNTHETIC,cloudy,0
+2025-04-05,lunch,veg_meals,38,31,7,0,,standard,0,weekend,0,SYNTHETIC,cloudy,0
+2025-04-05,lunch,lemon_rice,24,22,2,0,,standard,0,weekend,0,SYNTHETIC,cloudy,0
+2025-04-05,lunch,samosa,36,35,1,0,,standard,0,weekend,0,SYNTHETIC,cloudy,0
+2025-04-05,lunch,tea,45,33,9,3,quality hold,standard,0,weekend,0,SYNTHETIC,cloudy,0
+2025-04-06,lunch,idli,30,30,0,0,,standard,0,weekend,0,SYNTHETIC,cloudy,0
+2025-04-06,lunch,masala_dosa,26,26,0,0,,standard,0,weekend,0,SYNTHETIC,cloudy,0
+2025-04-06,lunch,veg_meals,27,27,0,0,,standard,0,weekend,0,SYNTHETIC,cloudy,0
+2025-04-06,lunch,lemon_rice,22,22,0,0,,standard,0,weekend,0,SYNTHETIC,cloudy,0
+2025-04-06,lunch,samosa,28,28,0,0,,standard,0,weekend,0,SYNTHETIC,cloudy,0
+2025-04-06,lunch,tea,37,34,3,0,,standard,0,weekend,0,SYNTHETIC,cloudy,0
+2025-04-07,lunch,idli,39,39,0,0,,standard,0,weekday,0,SYNTHETIC,clear,0
+2025-04-07,lunch,masala_dosa,30,30,0,0,,standard,0,weekday,0,SYNTHETIC,clear,0
+2025-04-07,lunch,veg_meals,38,38,0,0,,standard,0,weekday,0,SYNTHETIC,clear,0
+2025-04-07,lunch,lemon_rice,29,29,0,0,,standard,0,weekday,0,SYNTHETIC,clear,0
+2025-04-07,lunch,samosa,37,37,0,0,,standard,0,weekday,0,SYNTHETIC,clear,0
+2025-04-07,lunch,tea,43,43,0,0,,standard,0,weekday,0,SYNTHETIC,clear,0
+2025-04-08,lunch,idli,38,33,3,2,quality hold,standard,0,weekday,0,SYNTHETIC,cloudy,0
+2025-04-08,lunch,masala_dosa,38,38,0,0,,standard,0,weekday,0,SYNTHETIC,cloudy,0
+2025-04-08,lunch,veg_meals,41,41,0,0,,standard,0,weekday,0,SYNTHETIC,cloudy,0
+2025-04-08,lunch,lemon_rice,34,32,2,0,,standard,0,weekday,0,SYNTHETIC,cloudy,0
+2025-04-08,lunch,samosa,33,33,0,0,,standard,0,weekday,0,SYNTHETIC,cloudy,0
+2025-04-08,lunch,tea,55,42,11,2,quality hold,standard,0,weekday,0,SYNTHETIC,cloudy,0
+2025-04-09,lunch,idli,49,39,9,1,quality hold,standard,0,weekday,0,SYNTHETIC,rain,0
+2025-04-09,lunch,masala_dosa,36,19,17,0,,standard,0,weekday,0,SYNTHETIC,rain,0
+2025-04-09,lunch,veg_meals,33,33,0,0,,standard,0,weekday,0,SYNTHETIC,rain,0
+2025-04-09,lunch,lemon_rice,27,27,0,0,,standard,0,weekday,0,SYNTHETIC,rain,0
+2025-04-09,lunch,samosa,32,32,0,0,,standard,0,weekday,0,SYNTHETIC,rain,0
+2025-04-09,lunch,tea,54,49,4,1,quality hold,standard,0,weekday,0,SYNTHETIC,rain,0
+2025-04-10,lunch,idli,32,31,1,0,,standard,0,weekday,0,SYNTHETIC,clear,0
+2025-04-10,lunch,masala_dosa,35,34,1,0,,standard,0,weekday,0,SYNTHETIC,clear,0
+2025-04-10,lunch,veg_meals,48,48,0,0,,standard,0,weekday,0,SYNTHETIC,clear,0
+2025-04-10,lunch,lemon_rice,30,26,4,0,,standard,0,weekday,0,SYNTHETIC,clear,0
+2025-04-10,lunch,samosa,34,33,1,0,,standard,0,weekday,0,SYNTHETIC,clear,0
+2025-04-10,lunch,tea,44,41,3,0,,standard,0,weekday,0,SYNTHETIC,clear,0
+2025-04-11,lunch,idli,48,48,0,0,,standard,0,friday,0,SYNTHETIC,clear,0
+2025-04-11,lunch,masala_dosa,40,34,5,1,quality hold,standard,0,friday,0,SYNTHETIC,clear,0
+2025-04-11,lunch,veg_meals,48,48,0,0,,standard,0,friday,0,SYNTHETIC,clear,0
+2025-04-11,lunch,lemon_rice,38,34,4,0,,standard,0,friday,0,SYNTHETIC,clear,0
+2025-04-11,lunch,samosa,44,42,2,0,,standard,0,friday,0,SYNTHETIC,clear,0
+2025-04-11,lunch,tea,47,47,0,0,,standard,0,friday,0,SYNTHETIC,clear,0
+2025-04-12,lunch,idli,36,32,3,1,quality hold,standard,0,weekend,0,SYNTHETIC,clear,0
+2025-04-12,lunch,masala_dosa,29,29,0,0,,standard,0,weekend,0,SYNTHETIC,clear,0
+2025-04-12,lunch,veg_meals,35,35,0,0,,standard,0,weekend,0,SYNTHETIC,clear,0
+2025-04-12,lunch,lemon_rice,25,23,2,0,,standard,0,weekend,0,SYNTHETIC,clear,0
+2025-04-12,lunch,samosa,40,40,0,0,,standard,0,weekend,0,SYNTHETIC,clear,0
+2025-04-12,lunch,tea,40,38,2,0,,standard,0,weekend,0,SYNTHETIC,clear,0
+2025-04-13,lunch,idli,38,33,4,1,quality hold,standard,1,weekend,0,SYNTHETIC,cloudy,0
+2025-04-13,lunch,masala_dosa,30,30,0,0,,standard,1,weekend,0,SYNTHETIC,cloudy,0
+2025-04-13,lunch,veg_meals,40,40,0,0,,standard,1,weekend,0,SYNTHETIC,cloudy,0
+2025-04-13,lunch,lemon_rice,28,28,0,0,,standard,1,weekend,0,SYNTHETIC,cloudy,0
+2025-04-13,lunch,samosa,41,41,0,0,,standard,1,weekend,0,SYNTHETIC,cloudy,0
+2025-04-13,lunch,tea,54,47,7,0,,standard,1,weekend,0,SYNTHETIC,cloudy,0
+2025-04-14,lunch,idli,38,38,0,0,,standard,0,weekday,0,SYNTHETIC,clear,0
+2025-04-14,lunch,masala_dosa,38,27,11,0,,standard,0,weekday,0,SYNTHETIC,clear,0
+2025-04-14,lunch,veg_meals,51,46,5,0,,standard,0,weekday,0,SYNTHETIC,clear,0
+2025-04-14,lunch,lemon_rice,34,23,10,1,quality hold,standard,0,weekday,0,SYNTHETIC,clear,0
+2025-04-14,lunch,samosa,32,32,0,0,,standard,0,weekday,0,SYNTHETIC,clear,0
+2025-04-14,lunch,tea,46,41,4,1,quality hold,standard,0,weekday,0,SYNTHETIC,clear,0
+2025-04-15,lunch,idli,45,41,4,0,,standard,0,weekday,0,SYNTHETIC,clear,0
+2025-04-15,lunch,masala_dosa,32,32,0,0,,standard,0,weekday,0,SYNTHETIC,clear,0
+2025-04-15,lunch,veg_meals,47,47,0,0,,standard,0,weekday,0,SYNTHETIC,clear,0
+2025-04-15,lunch,lemon_rice,30,30,0,0,,standard,0,weekday,0,SYNTHETIC,clear,0
+2025-04-15,lunch,samosa,41,41,0,0,,standard,0,weekday,0,SYNTHETIC,clear,0
+2025-04-15,lunch,tea,50,50,0,0,,standard,0,weekday,0,SYNTHETIC,clear,0
+2025-04-16,lunch,idli,39,39,0,0,,standard,0,weekday,0,SYNTHETIC,rain,0
+2025-04-16,lunch,masala_dosa,32,31,1,0,,standard,0,weekday,0,SYNTHETIC,rain,0
+2025-04-16,lunch,veg_meals,36,36,0,0,,standard,0,weekday,0,SYNTHETIC,rain,0
+2025-04-16,lunch,lemon_rice,25,25,0,0,,standard,0,weekday,0,SYNTHETIC,rain,0
+2025-04-16,lunch,samosa,34,28,4,2,quality hold,standard,0,weekday,0,SYNTHETIC,rain,0
+2025-04-16,lunch,tea,60,51,6,3,quality hold,standard,0,weekday,0,SYNTHETIC,rain,0
+2025-04-17,lunch,idli,37,34,1,2,quality hold,standard,0,weekday,0,SYNTHETIC,clear,0
+2025-04-17,lunch,masala_dosa,36,32,4,0,,standard,0,weekday,0,SYNTHETIC,clear,0
+2025-04-17,lunch,veg_meals,48,44,3,1,quality hold,standard,0,weekday,0,SYNTHETIC,clear,0
+2025-04-17,lunch,lemon_rice,36,32,4,0,,standard,0,weekday,0,SYNTHETIC,clear,0
+2025-04-17,lunch,samosa,43,43,0,0,,standard,0,weekday,0,SYNTHETIC,clear,0
+2025-04-17,lunch,tea,40,34,5,1,quality hold,standard,0,weekday,0,SYNTHETIC,clear,0
+2025-04-18,lunch,idli,49,49,0,0,,standard,0,friday,0,SYNTHETIC,clear,0
+2025-04-18,lunch,masala_dosa,33,30,3,0,,standard,0,friday,0,SYNTHETIC,clear,0
+2025-04-18,lunch,veg_meals,41,39,2,0,,standard,0,friday,0,SYNTHETIC,clear,0
+2025-04-18,lunch,lemon_rice,33,32,1,0,,standard,0,friday,0,SYNTHETIC,clear,0
+2025-04-18,lunch,samosa,39,29,10,0,,standard,0,friday,0,SYNTHETIC,clear,0
+2025-04-18,lunch,tea,43,43,0,0,,standard,0,friday,0,SYNTHETIC,clear,0
+2025-04-19,lunch,idli,40,36,4,0,,standard,0,weekend,0,SYNTHETIC,clear,0
+2025-04-19,lunch,masala_dosa,31,24,4,3,quality hold,standard,0,weekend,0,SYNTHETIC,clear,0
+2025-04-19,lunch,veg_meals,47,47,0,0,,standard,0,weekend,0,SYNTHETIC,clear,0
+2025-04-19,lunch,lemon_rice,34,25,9,0,,standard,0,weekend,0,SYNTHETIC,clear,0
+2025-04-19,lunch,samosa,30,30,0,0,,standard,0,weekend,0,SYNTHETIC,clear,0
+2025-04-19,lunch,tea,41,38,3,0,,standard,0,weekend,0,SYNTHETIC,clear,0
+2025-04-20,lunch,idli,39,37,2,0,,standard,0,weekend,0,SYNTHETIC,rain,0
+2025-04-20,lunch,masala_dosa,23,23,0,0,,standard,0,weekend,0,SYNTHETIC,rain,0
+2025-04-20,lunch,veg_meals,30,30,0,0,,standard,0,weekend,0,SYNTHETIC,rain,0
+2025-04-20,lunch,lemon_rice,21,21,0,0,,standard,0,weekend,0,SYNTHETIC,rain,0
+2025-04-20,lunch,samosa,22,22,0,0,,standard,0,weekend,0,SYNTHETIC,rain,0
+2025-04-20,lunch,tea,47,35,12,0,,standard,0,weekend,0,SYNTHETIC,rain,0
+2025-04-21,lunch,idli,39,39,0,0,,standard,0,weekday,0,SYNTHETIC,clear,0
+2025-04-21,lunch,masala_dosa,36,36,0,0,,standard,0,weekday,0,SYNTHETIC,clear,0
+2025-04-21,lunch,veg_meals,41,40,1,0,,standard,0,weekday,0,SYNTHETIC,clear,0
+2025-04-21,lunch,lemon_rice,37,30,7,0,,standard,0,weekday,0,SYNTHETIC,clear,0
+2025-04-21,lunch,samosa,40,36,3,1,quality hold,standard,0,weekday,0,SYNTHETIC,clear,0
+2025-04-21,lunch,tea,45,45,0,0,,standard,0,weekday,0,SYNTHETIC,clear,0
+2025-04-22,lunch,idli,37,33,4,0,,standard,0,weekday,0,SYNTHETIC,clear,0
+2025-04-22,lunch,masala_dosa,30,30,0,0,,standard,0,weekday,0,SYNTHETIC,clear,0
+2025-04-22,lunch,veg_meals,40,40,0,0,,standard,0,weekday,0,SYNTHETIC,clear,0
+2025-04-22,lunch,lemon_rice,31,31,0,0,,standard,0,weekday,0,SYNTHETIC,clear,0
+2025-04-22,lunch,samosa,41,41,0,0,,standard,0,weekday,0,SYNTHETIC,clear,0
+2025-04-22,lunch,tea,46,46,0,0,,standard,0,weekday,0,SYNTHETIC,clear,0
+2025-04-23,lunch,idli,34,34,0,0,,standard,0,weekday,0,SYNTHETIC,cloudy,0
+2025-04-23,lunch,masala_dosa,32,32,0,0,,standard,0,weekday,0,SYNTHETIC,cloudy,0
+2025-04-23,lunch,veg_meals,40,35,4,1,quality hold,standard,0,weekday,0,SYNTHETIC,cloudy,0
+2025-04-23,lunch,lemon_rice,28,28,0,0,,standard,0,weekday,0,SYNTHETIC,cloudy,0
+2025-04-23,lunch,samosa,39,35,4,0,,standard,0,weekday,0,SYNTHETIC,cloudy,0
+2025-04-23,lunch,tea,58,39,16,3,quality hold,standard,0,weekday,0,SYNTHETIC,cloudy,0
+2025-04-24,lunch,idli,35,35,1,0,,standard,0,weekday,0,SYNTHETIC,clear,0
+2025-04-24,lunch,masala_dosa,39,39,0,0,,standard,0,weekday,0,SYNTHETIC,clear,0
+2025-04-24,lunch,veg_meals,47,47,0,0,,standard,0,weekday,0,SYNTHETIC,clear,0
+2025-04-24,lunch,lemon_rice,25,23,2,0,,standard,0,weekday,0,SYNTHETIC,clear,0
+2025-04-24,lunch,samosa,31,31,0,0,,standard,0,weekday,0,SYNTHETIC,clear,0
+2025-04-24,lunch,tea,50,50,0,0,,standard,0,weekday,0,SYNTHETIC,clear,0
+2025-04-25,lunch,idli,39,39,1,0,,standard,0,friday,0,SYNTHETIC,clear,0
+2025-04-25,lunch,masala_dosa,40,40,0,0,,standard,0,friday,0,SYNTHETIC,clear,0
+2025-04-25,lunch,veg_meals,49,49,0,0,,standard,0,friday,0,SYNTHETIC,clear,0
+2025-04-25,lunch,lemon_rice,32,32,0,0,,standard,0,friday,0,SYNTHETIC,clear,0
+2025-04-25,lunch,samosa,40,28,7,5,quality hold,standard,0,friday,0,SYNTHETIC,clear,0
+2025-04-25,lunch,tea,55,54,1,0,,standard,0,friday,0,SYNTHETIC,clear,0
+2025-04-26,lunch,idli,41,41,0,0,,standard,0,weekend,0,SYNTHETIC,clear,0
+2025-04-26,lunch,masala_dosa,34,34,0,0,,standard,0,weekend,0,SYNTHETIC,clear,0
+2025-04-26,lunch,veg_meals,34,34,0,0,,standard,0,weekend,0,SYNTHETIC,clear,0
+2025-04-26,lunch,lemon_rice,33,28,5,0,,standard,0,weekend,0,SYNTHETIC,clear,0
+2025-04-26,lunch,samosa,35,29,6,0,,standard,0,weekend,0,SYNTHETIC,clear,0
+2025-04-26,lunch,tea,44,44,0,0,,standard,0,weekend,0,SYNTHETIC,clear,0
+2025-04-27,lunch,idli,30,29,1,0,,standard,0,weekend,0,SYNTHETIC,clear,0
+2025-04-27,lunch,masala_dosa,30,30,0,0,,standard,0,weekend,0,SYNTHETIC,clear,0
+2025-04-27,lunch,veg_meals,32,32,0,0,,standard,0,weekend,0,SYNTHETIC,clear,0
+2025-04-27,lunch,lemon_rice,20,20,0,0,,standard,0,weekend,0,SYNTHETIC,clear,0
+2025-04-27,lunch,samosa,26,26,0,0,,standard,0,weekend,0,SYNTHETIC,,0
+2025-04-27,lunch,tea,37,37,0,0,,standard,0,weekend,0,SYNTHETIC,clear,0

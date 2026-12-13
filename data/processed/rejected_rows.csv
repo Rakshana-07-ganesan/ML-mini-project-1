@@ -1,0 +1,6 @@
+service_date,meal_slot,item_id,units_prepared,units_sold,leftover_units,other_disposal,disposal_reason,price_band,event_flag,day_type,closure_flag,source,weather,exam_flag,reconciliation_difference,has_disposal_reason,quality_ok,censored,quality_issue
+2025-03-16,lunch,idli,23,19,5,0,,standard,0,weekend,0,SYNTHETIC,clear,1,-1,True,False,False,stock does not reconcile
+2025-03-16,lunch,veg_meals,27,22,6,0,,standard,0,weekend,0,SYNTHETIC,clear,1,-1,True,False,False,stock does not reconcile
+2025-04-03,lunch,samosa,34,32,3,0,,standard,0,weekday,0,SYNTHETIC,clear,0,-1,True,False,False,stock does not reconcile
+2025-04-24,lunch,idli,35,35,1,0,,standard,0,weekday,0,SYNTHETIC,clear,0,-1,True,False,False,stock does not reconcile
+2025-04-25,lunch,idli,39,39,1,0,,standard,0,friday,0,SYNTHETIC,clear,0,-1,True,False,False,stock does not reconcile
