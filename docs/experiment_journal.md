@@ -38,6 +38,16 @@
   item-services. Results are from the fixed-seed generator.
 - Acceptance suite: see `outputs/test_log.txt`; test status and names are
   written from pytest outcomes.
+- Final pins: pandas 3.1.2, NumPy 2.4.6, scikit-learn 1.9.1, Streamlit
+  1.68.0, Plotly 7.2.0, matplotlib 3.11.2, PyYAML 6.0.4, joblib 1.6.0,
+  pytest 9.2.0, and ReportLab 5.1.3. All ten pins resolved to binary wheels
+  for Windows CPython 3.11 in pip's target-version dry run.
+- A new isolated environment using the available Python 3.14.4 installed the
+  pinned requirements from scratch; all 13 pytest tests passed, and the app
+  and committed model loaded. This is not a runtime test on Python 3.11.
+- GitHub publishing was not possible in this workspace: no `origin` remote is
+  configured and no GitHub account action was available. See README for the
+  exact steps the repository owner must complete.
 
 ## Changes and decisions
 
@@ -53,8 +63,9 @@
    distribution exists, so changing shelf-life hours does not invent an
    additional cost effect.
 6. This workspace has Python 3.14.4, not Python 3.11. The pinned project
-   dependencies installed and tests ran in a local Python 3.14 virtual
-   environment. A true Python 3.11 clean install could not be run here.
+   dependencies installed and tests ran in isolated Python 3.14 environments.
+   The pip target-version check confirmed Python 3.11 wheels, but a true
+   Python 3.11 runtime clean install could not be run here.
 
 ## To reproduce
 

@@ -1,4 +1,4 @@
 service_date,meal_slot,item_id,day_type,event_flag,exam_flag,weather,units_prepared,units_sold,leftover_units,censored,true_demand,forecast_random_forest,forecast_hist_gradient_boosting,forecast_baseline,forecast_selected,interval_low,interval_high,absolute_error_selected,interval_covered,demand_estimate_uncorrected,demand_estimate_corrected
-2025-04-23,lunch,lemon_rice,weekday,0,0,cloudy,28,28,0,True,51,28.49818578391556,28.09469346918564,28.25,28.49818578391556,22,34,22.50181421608444,False,28,30.444444444444443
-2025-04-15,lunch,tea,weekday,0,0,clear,50,50,0,True,66,44.07334856636119,45.43956155929339,44.25,44.07334856636119,39,63,21.92665143363881,False,50,52.5
+2025-04-23,lunch,lemon_rice,weekday,0,0,cloudy,28,28,0,True,51,28.498185783915563,28.09469346918564,28.25,28.498185783915563,22,34,22.501814216084437,False,28,30.444444444444443
+2025-04-15,lunch,tea,weekday,0,0,clear,50,50,0,True,66,44.07334856636118,45.43956155929339,44.25,44.07334856636118,39,63,21.926651433638817,False,50,52.5
 2025-04-19,lunch,veg_meals,weekend,0,0,clear,47,47,0,True,57,37.12718558119893,35.72287610515551,36.25,37.12718558119893,32,56,19.87281441880107,False,47,47.0
