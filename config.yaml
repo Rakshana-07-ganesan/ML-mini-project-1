@@ -1,0 +1,61 @@
+project:
+  name: Smart Canteen Food Waste Planner
+  random_seed: 2026
+  meal_slot: lunch
+  service_start: "2025-01-06"
+  weeks: 16
+items:
+  - id: idli
+    label: Idli
+    unit_cost: 12
+    selling_price: 30
+    shortage_penalty: 8
+    salvage_value: 0
+    shelf_life_hours: 5
+    max_safe_quantity: 180
+    popularity: 1.15
+  - id: masala_dosa
+    label: Masala dosa
+    unit_cost: 28
+    selling_price: 65
+    shortage_penalty: 15
+    salvage_value: 0
+    shelf_life_hours: 3
+    max_safe_quantity: 120
+    popularity: 1.0
+  - id: veg_meals
+    label: Veg meals
+    unit_cost: 42
+    selling_price: 90
+    shortage_penalty: 18
+    salvage_value: 0
+    shelf_life_hours: 3
+    max_safe_quantity: 150
+    popularity: 1.25
+  - id: lemon_rice
+    label: Lemon rice
+    unit_cost: 20
+    selling_price: 48
+    shortage_penalty: 10
+    salvage_value: 0
+    shelf_life_hours: 4
+    max_safe_quantity: 140
+    popularity: 0.9
+  - id: samosa
+    label: Samosa
+    unit_cost: 10
+    selling_price: 25
+    shortage_penalty: 7
+    salvage_value: 0
+    shelf_life_hours: 6
+    max_safe_quantity: 200
+    popularity: 1.1
+  - id: tea
+    label: Tea
+    unit_cost: 5
+    selling_price: 12
+    shortage_penalty: 3
+    salvage_value: 0
+    shelf_life_hours: 2
+    max_safe_quantity: 250
+    popularity: 1.4
