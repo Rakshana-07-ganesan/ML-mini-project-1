@@ -6,12 +6,15 @@ import pandas as pd
 REQUIRED_COLUMNS = [
     "service_date", "meal_slot", "item_id", "units_prepared", "units_sold",
     "leftover_units", "other_disposal", "disposal_reason", "price_band",
-    "event_flag", "day_type", "closure_flag", "source", "weather",
+    "event_flag", "exam_flag", "day_type", "closure_flag", "source", "weather",
 ]
 NUMERIC_COLUMNS = ["units_prepared", "units_sold", "leftover_units", "other_disposal"]
+FLAG_COLUMNS = ["event_flag", "exam_flag", "closure_flag"]
 
 
 def validate_schema(frame: pd.DataFrame) -> list[str]:
+    if frame.empty:
+        return ["CSV has no data rows."]
     missing = [column for column in REQUIRED_COLUMNS if column not in frame.columns]
     if missing:
         return [f"Missing required columns: {', '.join(missing)}"]
@@ -22,7 +25,45 @@ def validate_schema(frame: pd.DataFrame) -> list[str]:
             errors.append(f"{column} contains missing or non-numeric values.")
         if (values.dropna() < 0).any():
             errors.append(f"{column} contains negative values.")
+        if ((values.dropna() % 1) != 0).any():
+            errors.append(f"{column} must contain whole-number unit counts.")
+    for column in FLAG_COLUMNS:
+        values = pd.to_numeric(frame[column], errors="coerce")
+        if values.isna().any() or not values.isin([0, 1]).all():
+            errors.append(f"{column} must contain only 0 or 1.")
+    if pd.to_datetime(frame["service_date"], errors="coerce").isna().any():
+        errors.append("service_date contains missing or invalid dates.")
+    for column in ("item_id", "meal_slot", "day_type", "source"):
+        if frame[column].isna().any() or frame[column].astype(str).str.strip().eq("").any():
+            errors.append(f"{column} contains missing or blank values.")
+    day_types = {"weekday", "friday", "weekend"}
+    invalid_day_types = sorted(set(frame["day_type"].dropna().astype(str)) - day_types)
+    if invalid_day_types:
+        errors.append(f"day_type contains unsupported value(s): {', '.join(invalid_day_types)}.")
+    allowed_weather = {"clear", "rain", "cloudy"}
+    invalid_weather = sorted(
+        set(frame["weather"].dropna().astype(str).str.strip()) - allowed_weather - {""}
+    )
+    if invalid_weather:
+        errors.append(f"weather contains unsupported value(s): {', '.join(invalid_weather)}.")
     return errors
+
+
+def unknown_item_ids(frame: pd.DataFrame, known_item_ids: list[str]) -> list[str]:
+    """Return non-empty uploaded item ids absent from the model configuration."""
+    known = set(known_item_ids)
+    uploaded = set(frame["item_id"].dropna().astype(str).str.strip())
+    return sorted(uploaded - known)
+
+
+def sample_upload_csv(frame: pd.DataFrame, rows: int = 42) -> bytes:
+    """Build a clearly labelled sample download using the exact upload schema."""
+    missing = [column for column in REQUIRED_COLUMNS if column not in frame.columns]
+    if missing:
+        raise ValueError(f"Sample history is missing required columns: {', '.join(missing)}")
+    sample = frame.loc[:, REQUIRED_COLUMNS].head(rows).copy()
+    sample["source"] = "SYNTHETIC SAMPLE"
+    return sample.to_csv(index=False).encode("utf-8")
 
 
 def reconcile(frame: pd.DataFrame) -> pd.DataFrame:

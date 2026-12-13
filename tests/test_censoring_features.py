@@ -11,7 +11,7 @@ def test_sold_out_day_is_censored_and_corrected_above_sales():
         "service_date": "2025-01-06", "meal_slot": "lunch", "item_id": "idli",
         "units_prepared": 20, "units_sold": 20, "leftover_units": 0,
         "other_disposal": 0, "disposal_reason": "", "price_band": "standard",
-        "event_flag": 0, "day_type": "weekday", "closure_flag": 0,
+        "event_flag": 0, "exam_flag": 0, "day_type": "weekday", "closure_flag": 0,
         "source": "SYNTHETIC", "weather": "clear",
     }])
     checked = reconcile(sold_out_row)

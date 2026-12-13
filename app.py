@@ -13,7 +13,14 @@ from src.policies import evaluate_scenario
 from src.predict import load_model, predict_next
 from src.simulate import simulate_test
 from src.train import baseline_forecasts, fit_project
-from src.validate import apply_closure_corrections, reconcile, validate_schema
+from src.validate import (
+    REQUIRED_COLUMNS,
+    apply_closure_corrections,
+    reconcile,
+    sample_upload_csv,
+    unknown_item_ids,
+    validate_schema,
+)
 
 st.set_page_config(page_title="Smart Canteen Food Waste Planner", layout="wide")
 
@@ -295,6 +302,17 @@ def scenario_simulator(config: dict, artifact: dict) -> None:
 def holdout_upload(config: dict, artifact: dict) -> None:
     st.header("Holdout CSV upload")
     st.caption("Upload rows using the documented service schema. Do not upload personal/customer data.")
+    try:
+        sample_bytes = sample_upload_csv(load_history())
+    except (OSError, ValueError) as error:
+        st.error(f"Could not prepare the sample CSV: {error}")
+        return
+    st.download_button(
+        "Download sample holdout CSV",
+        sample_bytes,
+        file_name="sample_holdout_synthetic.csv",
+        mime="text/csv",
+    )
     uploaded = st.file_uploader("Upload CSV", type=["csv"])
     if uploaded is None:
         return
@@ -302,35 +320,50 @@ def holdout_upload(config: dict, artifact: dict) -> None:
         frame = pd.read_csv(uploaded)
     except (UnicodeDecodeError, pd.errors.ParserError, ValueError) as error:
         st.error(f"Could not read the CSV: {error}")
-        return
+        st.stop()
+    if frame.empty:
+        st.error("CSV has no data rows.")
+        st.stop()
+    missing_columns = [column for column in REQUIRED_COLUMNS if column not in frame.columns]
+    if missing_columns:
+        st.error(f"Missing required columns: {', '.join(missing_columns)}")
+        st.stop()
     schema_errors = validate_schema(frame)
     if schema_errors:
         for message in schema_errors:
             st.error(message)
-        return
+        st.stop()
+    unknown = unknown_item_ids(frame, artifact["item_ids"])
+    if unknown:
+        st.error(f"Unknown item id(s): {', '.join(unknown)}. Add these items to config.yaml and retrain.")
+        st.stop()
     try:
         checked = reconcile(frame)
     except ValueError as error:
         st.error(f"CSV validation failed: {error}")
-        return
+        st.stop()
     invalid = checked.loc[~checked["quality_ok"]]
-    unknown = sorted(set(checked["item_id"].astype(str)) - set(artifact["item_ids"]))
     if not invalid.empty:
-        st.error(f"{len(invalid)} row(s) fail reconciliation/date checks. Correct them before prediction.")
+        st.error(
+            f"{len(invalid)} row(s) fail reconciliation or disposal-reason checks. "
+            "Correct them before prediction."
+        )
         st.dataframe(invalid, width="stretch", hide_index=True)
-        return
-    if unknown:
-        st.error(f"Unknown item id(s): {', '.join(unknown)}. Add these items to config.yaml and retrain.")
-        return
-    checked["closure_flag"] = pd.to_numeric(checked["closure_flag"], errors="coerce").fillna(0).astype(int)
-    checked["event_flag"] = pd.to_numeric(checked["event_flag"], errors="coerce").fillna(0).astype(int)
-    checked["exam_flag"] = pd.to_numeric(checked["exam_flag"], errors="coerce").fillna(0).astype(int)
-    features = build_features(checked, artifact["item_ids"])
-    if artifact["selected_model"] == "baseline":
-        score_frame = baseline_forecasts(checked, checked)
-        score_values = score_frame.reindex(checked.index).to_numpy()
-    else:
-        score_values = artifact["model"].predict(features[FEATURE_COLUMNS])
+        st.stop()
+    checked["item_id"] = checked["item_id"].astype(str).str.strip()
+    checked["closure_flag"] = pd.to_numeric(checked["closure_flag"]).astype(int)
+    checked["event_flag"] = pd.to_numeric(checked["event_flag"]).astype(int)
+    checked["exam_flag"] = pd.to_numeric(checked["exam_flag"]).astype(int)
+    try:
+        features = build_features(checked, artifact["item_ids"])
+        if artifact["selected_model"] == "baseline":
+            score_frame = baseline_forecasts(checked, checked)
+            score_values = score_frame.reindex(checked.index).to_numpy()
+        else:
+            score_values = artifact["model"].predict(features[FEATURE_COLUMNS])
+    except (ValueError, KeyError, TypeError, IndexError) as error:
+        st.error(f"Could not score the uploaded rows: {error}")
+        st.stop()
     checked["estimated_demand"] = score_values
     checked["error_vs_observed_sales_lower_bound"] = (
         checked["estimated_demand"] - checked["units_sold"]
@@ -345,7 +378,11 @@ def holdout_upload(config: dict, artifact: dict) -> None:
     event = st.checkbox("Next service has an event", key="upload_event")
     weather = st.selectbox("Next service weather", ["clear", "cloudy", "rain"], key="upload_weather")
     next_date = (pd.to_datetime(checked["service_date"]).max() + pd.Timedelta(days=1)).strftime("%Y-%m-%d")
-    advice = predict_next(checked, next_date, int(event), weather=weather, model_artifact=artifact)
+    try:
+        advice = predict_next(checked, next_date, int(event), weather=weather, model_artifact=artifact)
+    except (ValueError, KeyError, TypeError, IndexError) as error:
+        st.error(f"Could not predict the next service from this CSV: {error}")
+        st.stop()
     st.subheader(f"Next-service prediction ({next_date})")
     st.dataframe(advice, width="stretch", hide_index=True)
 

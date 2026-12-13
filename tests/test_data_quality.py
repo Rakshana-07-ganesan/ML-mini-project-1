@@ -10,7 +10,7 @@ def test_reconciliation_and_disposal_reason_validation():
         "service_date": "2025-01-06", "meal_slot": "lunch", "item_id": "idli",
         "units_prepared": 10, "units_sold": 7, "leftover_units": 2,
         "other_disposal": 1, "disposal_reason": "", "price_band": "standard",
-        "event_flag": 0, "day_type": "weekday", "closure_flag": 0,
+        "event_flag": 0, "exam_flag": 0, "day_type": "weekday", "closure_flag": 0,
         "source": "SYNTHETIC", "weather": "clear",
     }])
     checked = reconcile(frame)
