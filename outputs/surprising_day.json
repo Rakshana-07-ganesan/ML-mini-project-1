@@ -1,0 +1,23 @@
+{
+  "service_date": "2025-04-23 00:00:00",
+  "meal_slot": "lunch",
+  "item_id": "lemon_rice",
+  "day_type": "weekday",
+  "event_flag": 0,
+  "exam_flag": 0,
+  "weather": "cloudy",
+  "units_prepared": 28,
+  "units_sold": 28,
+  "leftover_units": 0,
+  "censored": true,
+  "true_demand": 51,
+  "forecast_random_forest": 28.498185783915563,
+  "forecast_hist_gradient_boosting": 28.09469346918564,
+  "forecast_baseline": 28.25,
+  "forecast_selected": 28.498185783915563,
+  "absolute_error_selected": 22.501814216084437,
+  "demand_estimate_uncorrected": 28,
+  "demand_estimate_corrected": 30.444444444444443,
+  "label": "SYNTHETIC",
+  "possible_causes": "Synthetic demand noise; stock-out censoring; event, exam, or weather effects."
+}

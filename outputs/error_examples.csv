@@ -1,0 +1,4 @@
+service_date,meal_slot,item_id,day_type,event_flag,exam_flag,weather,units_prepared,units_sold,leftover_units,censored,true_demand,forecast_random_forest,forecast_hist_gradient_boosting,forecast_baseline,forecast_selected,absolute_error_selected,demand_estimate_uncorrected,demand_estimate_corrected
+2025-04-23,lunch,lemon_rice,weekday,0,0,cloudy,28,28,0,True,51,28.498185783915563,28.09469346918564,28.25,28.498185783915563,22.501814216084437,28,30.444444444444443
+2025-04-15,lunch,tea,weekday,0,0,clear,50,50,0,True,66,44.07334856636117,45.43956155929339,44.25,44.07334856636117,21.92665143363883,50,52.5
+2025-04-19,lunch,veg_meals,weekend,0,0,clear,47,47,0,True,57,37.12718558119893,35.72287610515551,36.25,37.12718558119893,19.87281441880107,47,47.0

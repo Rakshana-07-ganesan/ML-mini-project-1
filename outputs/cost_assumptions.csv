@@ -1,0 +1,7 @@
+item_id,unit_cost_inr_assumption,selling_price_inr_assumption,shortage_penalty_inr_assumption,salvage_value_inr_assumption,shelf_life_hours_assumption,max_safe_quantity_assumption,source
+idli,12,30,8,0,5,180,"ASSUMPTION, INR"
+masala_dosa,28,65,15,0,3,120,"ASSUMPTION, INR"
+veg_meals,42,90,18,0,3,150,"ASSUMPTION, INR"
+lemon_rice,20,48,10,0,4,140,"ASSUMPTION, INR"
+samosa,10,25,7,0,6,200,"ASSUMPTION, INR"
+tea,5,12,3,0,2,250,"ASSUMPTION, INR"
