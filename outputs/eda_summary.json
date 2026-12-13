@@ -1,0 +1,20 @@
+{
+  "label": "SYNTHETIC",
+  "accepted_rows": 667,
+  "date_start": "2025-01-06",
+  "date_end": "2025-04-27",
+  "missing_values_in_weather_or_price": {
+    "weather": 3,
+    "price_band": 3
+  },
+  "blank_disposal_reason_when_disposal_is_zero": 538,
+  "censored_rows": 381,
+  "items": {
+    "masala_dosa": 112,
+    "lemon_rice": 112,
+    "tea": 112,
+    "veg_meals": 111,
+    "samosa": 111,
+    "idli": 109
+  }
+}
