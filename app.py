@@ -201,11 +201,20 @@ def eda_and_model(artifact: dict) -> None:
                            title="SYNTHETIC: Mean observed sales by item"),
                     width="stretch")
     weekday = data.copy()
-    weekday["weekday"] = pd.to_datetime(weekday["service_date"]).dt.day_name()
     weekday_order = ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday", "Saturday", "Sunday"]
-    weekday_means = weekday.groupby(["weekday", "item_id"], as_index=False)["units_sold"].mean()
+    weekday["weekday"] = pd.Categorical(
+        pd.to_datetime(weekday["service_date"]).dt.day_name(),
+        categories=weekday_order,
+        ordered=True,
+    )
+    weekday_means = (
+        weekday.groupby(["weekday", "item_id"], as_index=False, observed=True)["units_sold"]
+        .mean()
+        .sort_values(["item_id", "weekday"])
+    )
     c2.plotly_chart(px.line(
         weekday_means, x="weekday", y="units_sold", color="item_id",
+        line_group="item_id", markers=True,
         category_orders={"weekday": weekday_order},
         title="SYNTHETIC: Mean observed sales by weekday",
     ), width="stretch")
